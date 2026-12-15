@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="theme-color" content="#0f5f5a"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="description" content="UrbanRepair360 repair queue. Report a street issue and send it to the dashboard."/>
+  <title>UrbanRepair360</title>
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="icons/icon-180.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="css/app.css"/>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div>
+          <p class="eyebrow">Street maintenance</p>
+          <h1>UrbanRepair360</h1>
+        </div>
+      </div>
+      <button type="button" class="role-chip" id="roleChip" aria-label="Switch role">Citizen</button>
+    </header>
+
+    <main class="screens">
+      <!-- REPORT / LIVE DETECT -->
+      <section class="screen active" id="screen-report" data-screen="report">
+        <div class="detect-stage" id="detectStage">
+          <video id="liveVideo" playsinline autoplay muted></video>
+          <canvas id="snapCanvas" hidden></canvas>
+          <img id="freezeFrame" alt="" hidden/>
+          <input id="photoInput" type="file" accept="image/*" hidden/>
+          <input id="videoInput" type="file" accept="video/*,image/*" hidden/>
+          <div class="detect-fallback" id="detectFallback">
+            <p>Camera permission is required</p>
+            <button type="button" class="btn primary" id="startCamBtn">Open camera</button>
+            <button type="button" class="btn ghost" id="fileCamBtn">Choose from gallery</button>
+            <button type="button" class="btn ghost" id="fileVidBtn">Choose a video</button>
+          </div>
+
+          <div class="scan-grid" aria-hidden="true"></div>
+          <div class="focus-frame" id="focusFrame" hidden>
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <span class="focus-dot"></span>
+          </div>
+          <div class="scan-line" id="scanLine" hidden></div>
+          <p class="detect-status" id="detectStatus">Frame the issue, then submit the report.</p>
+
+          <div class="shutter-wrap" id="shutterWrap">
+            <button type="button" class="live-side-btn" id="liveGalleryBtn" aria-label="Pick from gallery">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10.5" r="1.6" fill="currentColor"/><path d="M5.5 16.5l4.2-4.2a1.2 1.2 0 011.7 0L16 17l1.6-1.6a1.2 1.2 0 011.7 0l1.2 1.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Gallery</span>
+            </button>
+            <div class="shutter-core">
+              <button type="button" class="shutter" id="shutterBtn" aria-label="Send photo"></button>
+              <p>Submit</p>
+            </div>
+            <button type="button" class="live-side-btn" id="liveVideoBtn" aria-label="Pick a short video">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="6.5" width="12" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M16.5 10.2L20.5 8v8l-4-2.2V10.2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              <span>Video</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUEUE -->
+      <section class="screen" id="screen-queue" data-screen="queue">
+        <div class="queue-top">
+          <div class="queue-actions">
+            <a class="action-btn action-primary" href="/dashboard/" target="_blank" rel="noopener">Operations desk</a>
+            <button type="button" class="action-btn action-ghost" id="exportBtn">Export summary</button>
+          </div>
+          <div class="stats-row" id="queueStats" aria-label="Queue summary"></div>
+          <div class="filter-block">
+            <span class="filter-label">Status</span>
+            <div class="chip-row" id="statusFilters">
+              <button type="button" class="chip on" data-filter="all">All</button>
+              <button type="button" class="chip" data-filter="queued">Queued</button>
+              <button type="button" class="chip" data-filter="repairing">Repairing</button>
+              <button type="button" class="chip" data-filter="done">Done</button>
+            </div>
+          </div>
+          <div class="tools">
+            <label class="class-pick">
+              <span>Class</span>
+              <select id="queueClass">
+                <option value="all">All classes</option>
+                <option value="littering_garbage">Litter</option>
+                <option value="vandalism">Vandalism</option>
+                <option value="broken_road_sign">Broken sign</option>
+                <option value="damaged_road">Damaged road</option>
+                <option value="illegal_parking">Illegal parking</option>
+                <option value="mixed_issues">Mixed issues</option>
+                <option value="pothole">Pothole</option>
+              </select>
+            </label>
+            <input id="queueSearch" type="search" placeholder="Search report or class" autocomplete="off"/>
+          </div>
+        </div>
+        <div class="job-list" id="jobList"></div>
+      </section>
+
+      <!-- MAP -->
+      <section class="screen" id="screen-map" data-screen="map">
+        <div class="map-shell">
+          <div id="map"></div>
+          <div class="map-legend">
+            <span><i class="u1"></i>1</span>
+            <span><i class="u2"></i>2</span>
+            <span><i class="u3"></i>3</span>
+            <span><i class="u4"></i>4</span>
+          </div>
+          <p class="map-note" id="mapNote"></p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="tabbar" aria-label="Main">
+      <button type="button" class="tab on" data-tab="report">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 7v10M7 12h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="3.5" y="4.5" width="17" height="15" rx="4" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>Report</span>
+      </button>
+      <button type="button" class="tab" data-tab="queue">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>Queue</span>
+      </button>
+      <button type="button" class="tab" data-tab="map">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6.5l4.5-1.5L14 6.5l5-1.5v13l-5 1.5-4.5-1.5L5 19.5v-13z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 5v13M14 6.5v13" stroke="currentColor" stroke-width="1.4"/></svg>
+        <span>Map</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="sheet" id="sheet" hidden>
+    <button type="button" class="sheet-scrim" id="sheetScrim" aria-label="Close"></button>
+    <div class="sheet-panel" role="dialog" aria-modal="true">
+      <div class="sheet-handle"></div>
+      <div class="sheet-photo" id="sheetPhoto"></div>
+      <div class="sheet-body">
+        <div class="sheet-title-row">
+          <h3 id="sheetTitle">Job</h3>
+          <span class="pill" id="sheetUrgency">4 Urgent</span>
+        </div>
+        <p class="sheet-meta" id="sheetMeta"></p>
+        <p class="sheet-flag" id="sheetFlag"></p>
+        <div class="sheet-actions" id="sheetActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose">Close</button>
+    <figure>
+      <img id="lightboxImg" alt=""/>
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/app.js?v=7"></script>
+</body>
+</html>

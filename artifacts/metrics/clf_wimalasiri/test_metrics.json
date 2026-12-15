@@ -1,0 +1,42 @@
+{
+  "member": "Wimalasiri",
+  "hf_id": "google/siglip-base-patch16-224",
+  "n_train": 2893,
+  "n_val": 667,
+  "best_val_macro_f1": 0.7693999401339948,
+  "freeze_backbone": false,
+  "run_test": true,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6525247117708577,
+      "train_macro_f1": 0.6138953661005991,
+      "val_macro_f1": 0.769020572376383,
+      "val_acc": 0.9310344827586207
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.13911350163983002,
+      "train_macro_f1": 0.8167099834732776,
+      "val_macro_f1": 0.7003055888704196,
+      "val_acc": 0.9025487256371814
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10416903699322635,
+      "train_macro_f1": 0.8290153021564038,
+      "val_macro_f1": 0.7588059157656165,
+      "val_acc": 0.9700149925037481
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05528595054503163,
+      "train_macro_f1": 0.9003291943604496,
+      "val_macro_f1": 0.7693999401339948,
+      "val_acc": 0.9415292353823088
+    }
+  ],
+  "test_macro_f1": 0.8245345529203353,
+  "test_acc": 0.9552572706935123,
+  "n_test": 447
+}

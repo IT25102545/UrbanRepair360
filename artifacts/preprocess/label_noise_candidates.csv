@@ -1,0 +1,405 @@
+file_path,class_slug,oof_pred,label_noise_score,quality_tier,has_detector_overlay,split
+Road Issues/Broken Road Sign Issues/IMG_8781_jpg.rf.82fc14de2b0d9d1ad5396b3b61fd7b64.jpg,broken_road_sign,illegal_parking,0.9999955892562866,augmented,False,train
+Road Issues/Damaged Road issues/Vanguard-Interlocking-Rubber-Speed-Hump-75mm-high-4_jpg.rf.98fc47d9170475ec667a1d541d182742.jpg,damaged_road,pothole,0.9998146891593933,severe_artifact,False,train
+Road Issues/Damaged Road issues/images-1_jpg.rf.75b8ec03bdfbce4860697c87cb672984.jpg,damaged_road,mixed_issues,0.9994099140167236,augmented,False,train
+Road Issues/Damaged Road issues/speed-bump-road-footage-074835336_iconl_jpeg_jpg.rf.21bde908dc677550802f7c788a15ad62.jpg,damaged_road,pothole,0.9993428587913513,augmented,False,train
+Road Issues/Mixed Issues/434_jpg.rf.22b63d2c202246979fd9d1fabed1f331.jpg,mixed_issues,pothole,0.9987930059432983,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2755351539867591403_jpg.rf.0e7a4b7a706fb662794506291038ee75.jpg,vandalism,broken_road_sign,0.998389720916748,clean,True,train
+Road Issues/Broken Road Sign Issues/IMG_9020_jpg.rf.8a2110c4786bbbba7c0eec99d953a8e9.jpg,broken_road_sign,vandalism,0.9983773231506348,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2699124506168088722_jpg.rf.d0fff46cb53f41018fcacbfa68fdd7e9.jpg,vandalism,mixed_issues,0.9978926777839661,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_9258_jpg.rf.b6072d118800c12738d9e2af1cacce38.jpg,broken_road_sign,vandalism,0.9973711967468262,severe_artifact,False,train
+Road Issues/Pothole Issues/297_jpg.rf.1e7a76f1ba6d705f5d73d3ca4e976d69.jpg,pothole,damaged_road,0.9973375201225281,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8721_jpg.rf.4c1fa611087d4dccdf893ab0776e146a.jpg,broken_road_sign,vandalism,0.9972679615020752,augmented,False,train
+Road Issues/Broken Road Sign Issues/image4-19-_jpeg_jpg.rf.857d412311789acde1103aa1edfb1efa.jpg,broken_road_sign,vandalism,0.9965392351150513,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2764858214434557373_jpg.rf.e90739beeb30a6423038362210d208d7.jpg,vandalism,broken_road_sign,0.9965291619300842,clean,True,train
+Road Issues/Pothole Issues/19_jpg.rf.74ea17db984ace99fdbecb5b2236df01.jpg,pothole,mixed_issues,0.9960154891014099,augmented,False,train
+Road Issues/Pothole Issues/449_jpg.rf.8de62662b622f5be8354e0cb9c5c05b4.jpg,pothole,mixed_issues,0.9956430196762085,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_1260_jpg.rf.377a584013bae183710d8c6a4d4b114c.jpg,vandalism,broken_road_sign,0.9951092600822449,clean,False,train
+Road Issues/Pothole Issues/532_jpg.rf.0f0f2bce0cd86dcd3efbe67df05e84e8.jpg,pothole,damaged_road,0.9942569136619568,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8100_jpg.rf.e614bc06c3718f520c56d90c7338a157.jpg,broken_road_sign,vandalism,0.9941879510879517,severe_artifact,False,train
+Road Issues/Pothole Issues/524_jpg.rf.2431da611fc4845c9f5d756c230bed32.jpg,pothole,mixed_issues,0.9941502213478088,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_688_jpg.rf.4a03336f6e23b86916467f1994ca5809.jpg,vandalism,mixed_issues,0.9926245808601379,clean,False,train
+Road Issues/Damaged Road issues/speed-bump-on-road-yellow-260nw-2145166599_jpeg_jpg.rf.1264b8875b7c97192684f95e0162e8a7.jpg,damaged_road,pothole,0.9924024343490601,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775444816046891615_jpg.rf.abdc8fc125c4b97636fca01719ebbe40.jpg,vandalism,broken_road_sign,0.9906584024429321,clean,False,train
+Road Issues/Illegal Parking Issues/parking-lot_jpg.rf.498747e51e2dfaff4ee319c9768aa44c.jpg,illegal_parking,vandalism,0.9886666536331177,augmented,True,train
+Road Issues/Mixed Issues/507_jpg.rf.789a33ab78ec72a1e6693ba3026d1968.jpg,mixed_issues,pothole,0.9880936741828918,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003756-596_jpg.rf.f73ed8115772add87a4b89587cf48409.jpg,vandalism,illegal_parking,0.9877684712409973,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_675_jpg.rf.04a0274aabfdebdcda9122d64a31c2fb.jpg,vandalism,mixed_issues,0.9873522520065308,clean,False,train
+Road Issues/Pothole Issues/430_jpg.rf.bd997567847e64c35a9cee6353861142.jpg,pothole,mixed_issues,0.9867729544639587,augmented,False,train
+Road Issues/Damaged Road issues/425_jpg.rf.05f7fde33cc9b7ea694f29ab10834ab3.jpg,damaged_road,pothole,0.9865259528160095,augmented,False,train
+Road Issues/Broken Road Sign Issues/image10-2-_jpeg_jpg.rf.064e219b2fe7e4690f0ecc07f9455baf.jpg,broken_road_sign,vandalism,0.9861606359481812,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9005_jpg.rf.c95e5918361e1bdcbedf49aa912a2553.jpg,broken_road_sign,vandalism,0.9859309196472168,clean,False,train
+Road Issues/Illegal Parking Issues/a61a0fdd678a0c9b3f3d8ddc1bad34a0_jpg.rf.5b23d09bd926e64bf97b2593e72d8d3f.jpg,illegal_parking,vandalism,0.9852994680404663,severe_artifact,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2706185060224375126_jpg.rf.3b7da76e09524e0c8fb8d3a0c1333229.jpg,vandalism,broken_road_sign,0.9851565361022949,augmented,True,train
+Road Issues/Pothole Issues/553_jpg.rf.1ef68de157c3d380792afc8a592569af.jpg,pothole,damaged_road,0.9838798642158508,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8779_jpg.rf.0c81cda7a53699be95d7c7186c1a4a61.jpg,broken_road_sign,vandalism,0.9836546778678894,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8101_jpg.rf.2fc03be02ac54a181b28e5446986da79.jpg,broken_road_sign,vandalism,0.9833970665931702,augmented,False,train
+Road Issues/Pothole Issues/490_jpg.rf.6a5ee980ea78a202a557f7f4b2c7cf4c.jpg,pothole,mixed_issues,0.9831925630569458,augmented,False,train
+Road Issues/Pothole Issues/194_jpg.rf.76687bcfb933268aca3421f422a4808d.jpg,pothole,damaged_road,0.9828994870185852,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9008_jpg.rf.206b2249aae6f6fe9245a1bcd744a0c0.jpg,broken_road_sign,vandalism,0.9824783205986023,severe_artifact,True,train
+Road Issues/Pothole Issues/289_jpg.rf.7603fdef0369e52ce22a22d65eb4409b.jpg,pothole,damaged_road,0.9803773760795593,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-66-_jpg.rf.2f50a307740dbbd0d835c658361e038d.jpg,vandalism,broken_road_sign,0.9802482724189758,severe_artifact,False,train
+Road Issues/Damaged Road issues/465_jpg.rf.04824a2c5d233c1049c8f532de2e55de.jpg,damaged_road,pothole,0.9800016283988953,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180721_091335_jpg.rf.8a77f58f5bb3d59d71aff69ef50bbe2e.jpg,vandalism,broken_road_sign,0.9787988066673279,clean,False,train
+Road Issues/Damaged Road issues/images-7_jpg.rf.bf458953ca005c5635c09d8be6ce73cd.jpg,damaged_road,pothole,0.9784228205680847,augmented,False,train
+Road Issues/Pothole Issues/380_jpg.rf.1e8606d51bf2b816a908b51fb522898a.jpg,pothole,illegal_parking,0.976884663105011,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8908_jpg.rf.b809492574300da7c9e9272eccb215ee.jpg,broken_road_sign,vandalism,0.9766122698783875,clean,False,train
+Road Issues/Pothole Issues/133_jpg.rf.239d2ac726283effc01753ef0d0c5068.jpg,pothole,damaged_road,0.9764221906661987,augmented,False,train
+Road Issues/Damaged Road issues/speed_humps_l1_jpg.rf.ce44d17ffd7a15228bbd202004e69225.jpg,damaged_road,pothole,0.9761156439781189,augmented,False,train
+Road Issues/Broken Road Sign Issues/image7-9-_jpeg_jpg.rf.0d05d414c9027ba2008b077f20889898.jpg,broken_road_sign,vandalism,0.976093590259552,augmented,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003756-385_jpg.rf.675442c497063cd67aa6c9ac347c8782.jpg,vandalism,broken_road_sign,0.9756239652633667,clean,False,train
+Road Issues/Pothole Issues/487_jpg.rf.6b049bbe4fe37162cf5a608fd99789df.jpg,pothole,damaged_road,0.9754948616027832,augmented,False,train
+Road Issues/Broken Road Sign Issues/CtZ_U1jVIAA4PqJ_jpg.rf.88928055211075f83ff3a6b4f4c9d954.jpg,broken_road_sign,vandalism,0.9740610718727112,clean,True,train
+Road Issues/Broken Road Sign Issues/Capture13_JPG_jpg.rf.4675b4d7c387d11c9c38151f61db9853.jpg,broken_road_sign,vandalism,0.9727768898010254,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_182_jpg.rf.21ca377cb712825c8613ecd5a0de0241.jpg,vandalism,illegal_parking,0.9726828932762146,severe_artifact,True,train
+Road Issues/Mixed Issues/568_jpg.rf.23f7bf36527ee67998f6ec358481b677.jpg,mixed_issues,pothole,0.9715989828109741,augmented,False,train
+Road Issues/Illegal Parking Issues/575c342c3a4296789015e949258691a5_jpg.rf.ef7c9d85c70722324f509d9e3f6b4ad8.jpg,illegal_parking,vandalism,0.9698076248168945,severe_artifact,True,train
+Road Issues/Broken Road Sign Issues/IMG_8730_jpg.rf.bf88076983cc978d6dcee98e50a0fc02.jpg,broken_road_sign,vandalism,0.9671470522880554,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_532_jpg.rf.6a7acb3fda83e280b6034b2adcaa642d.jpg,vandalism,damaged_road,0.9652126431465149,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_364_jpg.rf.86912c0505f7cab1b871dc6767ef6321.jpg,vandalism,broken_road_sign,0.9649372696876526,clean,True,train
+Road Issues/Broken Road Sign Issues/IMG_8960_jpg.rf.646035c61b5901a8a1ffff8555832c00.jpg,broken_road_sign,vandalism,0.9627508521080017,augmented,False,train
+Road Issues/Illegal Parking Issues/images-2_jpeg.rf.bcad43c7a57516d6743b94aaddc56232.jpg,illegal_parking,vandalism,0.9611111879348755,severe_artifact,False,train
+Road Issues/Broken Road Sign Issues/image9-3-_jpeg_jpg.rf.0bbf6b9b3d1fffbfde8ee760643a6485.jpg,broken_road_sign,vandalism,0.9585103988647461,augmented,False,train
+Road Issues/Broken Road Sign Issues/image6-12-_jpeg_jpg.rf.1cf177c1abf7693d763a54880301de7b.jpg,broken_road_sign,vandalism,0.9584698677062988,augmented,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2701757854838115112_jpg.rf.5a67f8847bbb056fc08e8a8914e3db67.jpg,vandalism,broken_road_sign,0.958011269569397,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/Vandalisme-2022_02_10-11_53_49_1379f604a73f1e0e9dd53f765048cc8d_960x640_thumb_jpg.rf.6b57c27a1008fdbaf9436e1084129289.jpg,vandalism,illegal_parking,0.9574297666549683,severe_artifact,False,train
+Road Issues/Broken Road Sign Issues/1343_jpg.rf.7604add2b91ca87a77974ffc197c59fb.jpg,broken_road_sign,vandalism,0.9564345479011536,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2700283033464313579_jpg.rf.8ce8e43839fa78615eef0a2089d9359c.jpg,vandalism,illegal_parking,0.9534910321235657,clean,True,train
+Road Issues/Damaged Road issues/HTB1dhrfMpXXXXXKXpXXq6xXFXXX0-jpg__jpeg_jpg.rf.63d994e2467126986b31c1a8b51418c5.jpg,damaged_road,pothole,0.9500653743743896,augmented,False,train
+Road Issues/Mixed Issues/560_jpg.rf.bbd6862f0a40fa2ca7488639675618e9.jpg,mixed_issues,pothole,0.9482229351997375,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003811-837_jpg.rf.c7ca7b4f70e8b92947a9414731a5a66b.jpg,vandalism,illegal_parking,0.9472715854644775,clean,False,train
+Road Issues/Damaged Road issues/speed-breakers3-500x500_jpg.rf.421d8eac7f04997b479261f1a5214748.jpg,damaged_road,pothole,0.9469010829925537,augmented,False,train
+Road Issues/Pothole Issues/222_jpg.rf.16d171d8ca9a06536ff8b6a7c9982c2e.jpg,pothole,mixed_issues,0.9458768367767334,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2685290846583250479_jpg.rf.5d11d38c73b4b218d41d61695ed66eae.jpg,vandalism,broken_road_sign,0.9448181986808777,clean,False,train
+Road Issues/Pothole Issues/227_jpg.rf.6dae0106aa0e19c829a62a4decc3a4ab.jpg,pothole,damaged_road,0.9437429904937744,severe_artifact,False,train
+Road Issues/Pothole Issues/235_jpg.rf.0d9f431801b313b19688fb74e07f4d44.jpg,pothole,damaged_road,0.9434694647789001,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_273_jpg.rf.75125ab1e5a9651d5dcd8219e246b218.jpg,vandalism,broken_road_sign,0.9428694844245911,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2777108685765996476_jpg.rf.5193307880bd95f21677eec226da4b77.jpg,vandalism,broken_road_sign,0.9427633285522461,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8099_jpg.rf.6f578201a1670cf56d14529bce2bff9b.jpg,broken_road_sign,vandalism,0.9423502683639526,augmented,False,train
+Road Issues/Broken Road Sign Issues/image1-39-_jpeg_jpg.rf.bf1cb23261ce15872ab88ab2e90ca57e.jpg,broken_road_sign,vandalism,0.9420382976531982,clean,True,train
+Road Issues/Broken Road Sign Issues/IMG_8969_jpg.rf.306dc64bd6a53e197f217550aef10f38.jpg,broken_road_sign,pothole,0.9414459466934204,augmented,False,train
+Road Issues/Pothole Issues/301_jpg.rf.09b0ad566527e12603fcafeb00c590fd.jpg,pothole,damaged_road,0.9412906169891357,augmented,False,train
+Road Issues/Damaged Road issues/images-34_jpg.rf.64d9b4a42f532210d78761025e1a2da4.jpg,damaged_road,pothole,0.9405940175056458,augmented,False,train
+Road Issues/Pothole Issues/113_jpg.rf.c44bb87423645d864bf64d325f849e0e.jpg,pothole,damaged_road,0.9396587610244751,augmented,False,train
+Road Issues/Pothole Issues/468_jpg.rf.a1d8ec61274486bb1e5c3c87f96ef605.jpg,pothole,mixed_issues,0.9394716620445251,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2704995228480361703_jpg.rf.9e83e5dedad74bc96af37e36ee4331b9.jpg,vandalism,illegal_parking,0.939456582069397,clean,False,train
+Road Issues/Broken Road Sign Issues/traffic-signs-on-a-post-in-montreal-province-of-quebec-canada-ct4a01_jpg.rf.2a2df2c09cc767900a42a22b60a28086.jpg,broken_road_sign,vandalism,0.9394351243972778,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775342683260043416_jpg.rf.318653c35fc50993d45bf4130e6df38e.jpg,vandalism,broken_road_sign,0.9376115202903748,clean,False,train
+Road Issues/Damaged Road issues/538_jpg.rf.d73196bb159d7629d5f0f8798dc16ee7.jpg,damaged_road,pothole,0.9375625848770142,severe_artifact,False,train
+Road Issues/Pothole Issues/120_jpg.rf.227b0806a58c3b498752dda2e03eeed4.jpg,pothole,damaged_road,0.9375505447387695,augmented,False,train
+Road Issues/Pothole Issues/598_jpg.rf.548c305fcd2d64ee87e10bc640e9c5d5.jpg,pothole,mixed_issues,0.9358727335929871,augmented,False,train
+Road Issues/Damaged Road issues/409_jpg.rf.c1819fa01f1f31a0ad70340ec57b8782.jpg,damaged_road,pothole,0.9342024326324463,augmented,False,train
+Road Issues/Pothole Issues/620_jpg.rf.23e80def44b7d5a237c3e0cd300a31b9.jpg,pothole,mixed_issues,0.9338070154190063,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776678101545507365_jpg.rf.6b9a0059759ac4bc78fa2720f992c807.jpg,vandalism,pothole,0.9335185289382935,clean,False,train
+Road Issues/Illegal Parking Issues/smart-car-park_jpeg.rf.3f644e5156c61f4cc83c089ae4e2aa05.jpg,illegal_parking,vandalism,0.9330794215202332,augmented,False,train
+Road Issues/Pothole Issues/556_jpg.rf.201e5a53998dc2273aa7349efec6dfdd.jpg,pothole,damaged_road,0.9326499700546265,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8990_jpg.rf.57b70a08e274c9b06f1e0a5e4c93255d.jpg,broken_road_sign,vandalism,0.9302541017532349,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_9273_JPG.rf.3c1eba09f08e22d8a5c2b222f7bcb83c.jpg,broken_road_sign,vandalism,0.9299910664558411,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180725_121700_jpg.rf.b81b223c8678190da91fc1bdda6417eb.jpg,vandalism,broken_road_sign,0.9248744249343872,severe_artifact,False,train
+Road Issues/Pothole Issues/166_jpg.rf.37467f10a589bbe9a345cbbe3ef1c467.jpg,pothole,mixed_issues,0.9238438010215759,augmented,False,train
+Road Issues/Damaged Road issues/Sacramento_unknown_jpg.rf.cf968f6a2892143f2149f26d1027811c.jpg,damaged_road,pothole,0.9227052927017212,augmented,False,train
+Road Issues/Pothole Issues/362_jpg.rf.4c04436dd01e1b39c54e4d0e14904526.jpg,pothole,damaged_road,0.9225586652755737,augmented,False,train
+Road Issues/Pothole Issues/410_jpg.rf.63fab39455e2ae4ec7b064795585c6eb.jpg,pothole,damaged_road,0.9217610359191895,augmented,False,train
+Road Issues/Broken Road Sign Issues/4ad0fe2776073788e59f25851b01691b_jpg.rf.5c26fa943d8bd606b596b79e5e2f2b95.jpg,broken_road_sign,vandalism,0.9214010238647461,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2754077428232931167_jpg.rf.c15fb41ea58675d2c7ed54b3c4851fa7.jpg,vandalism,pothole,0.9209871888160706,augmented,False,train
+Road Issues/Damaged Road issues/images-5_jpg.rf.9a13170afb24e46ace9c086de0da9fa2.jpg,damaged_road,pothole,0.9201844930648804,augmented,False,train
+Road Issues/Damaged Road issues/571_jpg.rf.07059c223a3b9a4bcedb7c718bf18b7c.jpg,damaged_road,mixed_issues,0.9185190796852112,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776890789642466997_jpg.rf.c47c72a0e09141b61539d66ff4301146.jpg,vandalism,broken_road_sign,0.9157871007919312,clean,False,train
+Road Issues/Pothole Issues/160_jpg.rf.5e996c394a6dd13068ac479850bbbfd2.jpg,pothole,damaged_road,0.9139012098312378,augmented,False,train
+Road Issues/Pothole Issues/442_jpg.rf.22d32d1eb2dc34a31af6ab1b0df57e68.jpg,pothole,damaged_road,0.9112831354141235,augmented,False,train
+Road Issues/Damaged Road issues/234_jpg.rf.492fb837914dcc279708e05d4a76a8cb.jpg,damaged_road,pothole,0.9103235602378845,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776774197923306964_jpg.rf.fe04b0c0a8738fa2695ad4e86217e70c.jpg,vandalism,pothole,0.9090997576713562,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180719_143627_jpg.rf.cbc343fa2edbeee4e16c56ccce78f416.jpg,vandalism,illegal_parking,0.9072423577308655,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_8710_jpg.rf.5031f7c11747eb074cfa15547bdca46f.jpg,broken_road_sign,illegal_parking,0.9069965481758118,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_531_jpg.rf.f32d9ec2dc150686766558e6785f5380.jpg,vandalism,pothole,0.9054002165794373,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_368_jpg.rf.9cab35996ea38ee3cb5d004695a9f732.jpg,vandalism,broken_road_sign,0.9046068787574768,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003803-336_jpg.rf.57ea15c7695dc7bf5c1df5285800ce47.jpg,vandalism,broken_road_sign,0.9045530557632446,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776549465689936716_jpg.rf.61016e409fc549fff3a7b01e08b34d27.jpg,vandalism,illegal_parking,0.9010694622993469,clean,True,train
+Road Issues/Pothole Issues/473_jpg.rf.b5804c32bb7cbfc2478ddf309edd3d9a.jpg,pothole,damaged_road,0.9006530046463013,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8664_jpg.rf.fa9c3b6b100916290da7846725a07d78.jpg,broken_road_sign,vandalism,0.896891176700592,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2777028164540550834_jpg.rf.8645d9552eb1eef18a4c09783f064ca8.jpg,vandalism,broken_road_sign,0.8959118127822876,clean,True,train
+Road Issues/Broken Road Sign Issues/IMG_9015_jpg.rf.08ade42aeaaff2707be21be19d635bae.jpg,broken_road_sign,vandalism,0.8957694172859192,severe_artifact,False,train
+Road Issues/Pothole Issues/503_jpg.rf.27e70db51a7065fbc112cb9992c276af.jpg,pothole,mixed_issues,0.8941552042961121,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2754558093523228547_jpg.rf.3e6d9e646d60b203c4f95249eb77715f.jpg,vandalism,broken_road_sign,0.8938820958137512,clean,True,train
+Road Issues/Pothole Issues/484_jpg.rf.110666adcfb3b7a6e7b013ae9939392a.jpg,pothole,mixed_issues,0.8917824029922485,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180720_143232_jpg.rf.da5b1bfed456c1534a2bc51e7f90ff4d.jpg,vandalism,broken_road_sign,0.8916254043579102,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-24-_jpg.rf.fabb8ccf82aa27d494ba6695ea32fe42.jpg,vandalism,illegal_parking,0.889929473400116,clean,False,train
+Road Issues/Illegal Parking Issues/Illegally-Parked-Car_jpg.rf.56eca7515fa784dbc8939afd25ca6325.jpg,illegal_parking,broken_road_sign,0.8890083432197571,augmented,False,train
+Road Issues/Damaged Road issues/images-20_jpg.rf.2529958dbbb147381b4bdd9f0d0b8ff7.jpg,damaged_road,mixed_issues,0.8868837952613831,augmented,False,train
+Road Issues/Damaged Road issues/speed-bump-driveway-1_jpg.rf.35f8d42119622b5fe7e50b0d5439dbb8.jpg,damaged_road,pothole,0.8841196894645691,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776543591272306941_jpg.rf.309f155d10ba5854509e9cf289bc6c74.jpg,vandalism,damaged_road,0.8820263743400574,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180720_143255_jpg.rf.92b82532059b8945b7a728e325b025d6.jpg,vandalism,broken_road_sign,0.8818250894546509,clean,False,train
+Road Issues/Pothole Issues/241_jpg.rf.3e6178272528fa4d3fe90d93036b2d0d.jpg,pothole,damaged_road,0.8798523545265198,augmented,False,train
+Road Issues/Broken Road Sign Issues/deansunshine_landofsunshine_melbourne_streetart_graffiti_road-traffic-signs-of-melbourne-2019-18_jpg.rf.1babd83636b701661a1192b3053bea7c.jpg,broken_road_sign,vandalism,0.8788264989852905,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003811-165_jpg.rf.e99748d7ca052355d0e7e35d14f1c357.jpg,vandalism,broken_road_sign,0.8780385255813599,clean,False,train
+Road Issues/Pothole Issues/481_jpg.rf.1a87076cc922c08da88dcfaa19dde6b8.jpg,pothole,damaged_road,0.8774880170822144,severe_artifact,False,train
+Road Issues/Pothole Issues/93_jpg.rf.76087ec5a544bb25cf13fa3c063cb5d0.jpg,pothole,damaged_road,0.8711456060409546,augmented,False,train
+Road Issues/Pothole Issues/303_jpg.rf.114a010e740045d33e38c640bf7e21a5.jpg,pothole,mixed_issues,0.870956301689148,augmented,False,train
+Road Issues/Pothole Issues/383_jpg.rf.2af71996eddd076dcf35bc5c979fd1ea.jpg,pothole,damaged_road,0.8690375089645386,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_031805_jpg.rf.6e75e473435959394f4f06e4c05cb528.jpg,vandalism,broken_road_sign,0.8674288988113403,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2777109016117731907_jpg.rf.e685fce2ecf9f765406715288ad43ce1.jpg,vandalism,damaged_road,0.8629113435745239,clean,False,train
+Road Issues/Illegal Parking Issues/image-khaleejtimes-com_jpeg.rf.4dc3fac0187588cd34f5ecbe6013e23c.jpg,illegal_parking,vandalism,0.8599165678024292,augmented,False,train
+Road Issues/Pothole Issues/418_jpg.rf.3d9ed642e54ef94802278b4aae54ea8f.jpg,pothole,damaged_road,0.8588592410087585,augmented,False,train
+Road Issues/Pothole Issues/145_jpg.rf.1115f18da2ba93f0eefe6a518384b405.jpg,pothole,mixed_issues,0.8583499193191528,augmented,False,train
+Road Issues/Illegal Parking Issues/2012-09-12_06_36_36_jpg.rf.55e6011483b3fe359220b5e162a5e282.jpg,illegal_parking,vandalism,0.857262909412384,severe_artifact,False,train
+Road Issues/Pothole Issues/505_jpg.rf.14fac3723f602f985e0bcb634cce55f6.jpg,pothole,damaged_road,0.8568315505981445,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003753-149_jpg.rf.602d2e42dfcbe58ae1ce49cb4ccbcad1.jpg,vandalism,broken_road_sign,0.85667484998703,severe_artifact,False,train
+Road Issues/Damaged Road issues/yellow-stripe-speed-ramp-on-260nw-152248049_jpeg_jpg.rf.acfd51a9e87335a238aef1a38bfbb592.jpg,damaged_road,illegal_parking,0.8558322191238403,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180712_221652_jpg.rf.12de0dd376ed969399db6263df7bb2f0.jpg,vandalism,broken_road_sign,0.8535415530204773,severe_artifact,False,train
+Road Issues/Pothole Issues/607_jpg.rf.dbb3d99426ed9153d49a35477e79accd.jpg,pothole,damaged_road,0.8517997860908508,severe_artifact,False,train
+Road Issues/Damaged Road issues/478_jpg.rf.e2c0097d23884d27a75ceff19244186c.jpg,damaged_road,pothole,0.8500000238418579,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_031606_jpg.rf.4251601177319629d3e376264ec64e7e.jpg,vandalism,illegal_parking,0.8483117818832397,severe_artifact,False,train
+Road Issues/Broken Road Sign Issues/IMG_8209_jpg.rf.7911eea214e7f1916a2d49084a617c1c.jpg,broken_road_sign,illegal_parking,0.8448123931884766,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003800-752_jpg.rf.561a8d85633df2de1f8d749b1dbd7ea2.jpg,vandalism,broken_road_sign,0.844460666179657,clean,False,train
+Road Issues/Damaged Road issues/images-16_jpg.rf.1bf61da9f13dcb3efe1854bfeea1bd0a.jpg,damaged_road,pothole,0.8432243466377258,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8978_jpg.rf.05cb9edd60fa0d1d76be5cad287086ec.jpg,broken_road_sign,vandalism,0.8420472741127014,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2703640151039174418_jpg.rf.82598204ee5a71f763881f8557d0c969.jpg,vandalism,broken_road_sign,0.8382794260978699,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180811_083849_jpg.rf.92f8dd8d7aa1808e66f3d2094133fe20.jpg,vandalism,broken_road_sign,0.8350181579589844,clean,True,train
+Road Issues/Damaged Road issues/329_jpg.rf.2f8cef3b9de722ab42ea21ed719a6fc0.jpg,damaged_road,pothole,0.8322219848632812,augmented,False,train
+Road Issues/Pothole Issues/411_jpg.rf.66062c2d1a3e8acbd5cce697e754121a.jpg,pothole,mixed_issues,0.8300408720970154,augmented,False,train
+Road Issues/Pothole Issues/311_jpg.rf.56bbf49065b6329d6735484db04fa4a1.jpg,pothole,mixed_issues,0.829748272895813,augmented,False,train
+Road Issues/Illegal Parking Issues/1-vstiX3OBkyhtYtlJkgA2_g_jpeg.rf.afa47d431f04159c32521b3787523594.jpg,illegal_parking,vandalism,0.8290661573410034,severe_artifact,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2674841554387169326_jpg.rf.5a032f8fae2300b113c6534e6bceb7e0.jpg,vandalism,broken_road_sign,0.828059196472168,severe_artifact,False,train
+Road Issues/Pothole Issues/37_jpg.rf.0e77cc1f8459be1639c29c7e0e6b3c7e.jpg,pothole,mixed_issues,0.8277266621589661,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180719_143034_jpg.rf.8fb615b8229a646d477d41903dec9c18.jpg,vandalism,broken_road_sign,0.8272562026977539,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_526_jpg.rf.2eb7a049de9be0056efe5147ac3c2168.jpg,vandalism,broken_road_sign,0.8267906308174133,clean,True,train
+Road Issues/Pothole Issues/95_jpg.rf.1d85f495da251f53cd544c4aedb12bba.jpg,pothole,damaged_road,0.8265929222106934,augmented,False,train
+Road Issues/Damaged Road issues/451_jpg.rf.92b7f6bbc6545fbe8dd621ecfc6db2a8.jpg,damaged_road,pothole,0.8247401714324951,augmented,False,train
+Road Issues/Pothole Issues/259_jpg.rf.0cad5a07aff357ce506cfa6afb9bd4d4.jpg,pothole,damaged_road,0.8241027593612671,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_452_jpg.rf.e4fcf8c1d06db16713a5a0de7113da35.jpg,vandalism,illegal_parking,0.8236824870109558,severe_artifact,False,train
+Road Issues/Mixed Issues/340_jpg.rf.49edd6235c33d986be3bf5cff045f6a7.jpg,mixed_issues,pothole,0.8236542344093323,augmented,False,train
+Road Issues/Pothole Issues/539_jpg.rf.655ebff046d01c7294bd1c5311564811.jpg,pothole,mixed_issues,0.822286069393158,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776814459491980271_jpg.rf.06cee4f373180f57128d0f98b2799dca.jpg,vandalism,illegal_parking,0.822128415107727,augmented,True,train
+Road Issues/Pothole Issues/599_jpg.rf.2e47ff2ff96d6f86ec98d061ab6e6b7d.jpg,pothole,damaged_road,0.8212666511535645,severe_artifact,False,train
+Road Issues/Damaged Road issues/388_jpg.rf.0ed25e98312f9f9e10196708c897a3b6.jpg,damaged_road,mixed_issues,0.8188110589981079,augmented,False,train
+Road Issues/Damaged Road issues/shree-balaji-marketing-bhawanipur-kolkata-digital-printing-services-on-magazine-sraj4cktcv_jpg.rf.e2c3fb0881df5df9e60f773b60b0bab7.jpg,damaged_road,pothole,0.8186327219009399,severe_artifact,False,train
+Road Issues/Pothole Issues/463_jpg.rf.49e585e5e61295be7ac8534ee989717e.jpg,pothole,damaged_road,0.8178868889808655,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776859333928091853_jpg.rf.014a8555b964674153f79f4a9c5419ea.jpg,vandalism,broken_road_sign,0.8174337148666382,clean,False,train
+Road Issues/Pothole Issues/171_jpg.rf.e248399093441cd304635005f91cef5e.jpg,pothole,damaged_road,0.8144637942314148,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8693_jpg.rf.3cbc7765886798cae1ad156ae4d738ac.jpg,broken_road_sign,vandalism,0.8120546340942383,augmented,True,train
+Road Issues/Damaged Road issues/Speed-Hump-Installation__51551-1536282117-500-750_jpg.rf.d8c8735a02023e78bc47b453abc02dd3.jpg,damaged_road,mixed_issues,0.8100219964981079,augmented,False,train
+Road Issues/Pothole Issues/474_jpg.rf.44c91a53974a4c759f01f6284a31702a.jpg,pothole,damaged_road,0.808711051940918,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8967_jpg.rf.97746043235883f051756979a390424f.jpg,broken_road_sign,damaged_road,0.8007766008377075,augmented,False,train
+Road Issues/Pothole Issues/189_jpg.rf.b62a80bacee586c654bfb13a4749fa2b.jpg,pothole,damaged_road,0.7977023720741272,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180723_124904_jpg.rf.3ede229818dcb8cea698340b2fb7790a.jpg,vandalism,illegal_parking,0.7952456474304199,severe_artifact,False,train
+Road Issues/Pothole Issues/261_jpg.rf.694c5c4cfed4962339138d91e3c797de.jpg,pothole,mixed_issues,0.7935029864311218,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180810_091808_jpg.rf.01ac7d3571a5bcff9d6bf8d3e43f2014.jpg,vandalism,broken_road_sign,0.7933127284049988,clean,False,train
+Road Issues/Mixed Issues/401_jpg.rf.082456dfbbb63e122b73ffd841b140ff.jpg,mixed_issues,pothole,0.7921464443206787,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180713_104837_jpg.rf.3f5eb257ec9778a9df56f95a471a7945.jpg,vandalism,illegal_parking,0.7899479269981384,severe_artifact,False,train
+Road Issues/Pothole Issues/107_jpg.rf.8c24b14c6a5fac4710e9be6d1ed11d90.jpg,pothole,damaged_road,0.7890161275863647,augmented,False,train
+Road Issues/Pothole Issues/592_jpg.rf.18bdeb7deff3c5dc09b76204f0a3c845.jpg,pothole,mixed_issues,0.7790436744689941,augmented,False,train
+Road Issues/Pothole Issues/548_jpg.rf.1181e29ceb88f607aca79146081b191c.jpg,pothole,damaged_road,0.7776060700416565,augmented,False,train
+Road Issues/Pothole Issues/72_jpg.rf.55c7c051b24ad0468487ed7ba3980200.jpg,pothole,damaged_road,0.7773222923278809,augmented,False,train
+Road Issues/Broken Road Sign Issues/Capture1_JPG_jpg.rf.1a52c7413f01fe79a2e124f098c37925.jpg,broken_road_sign,vandalism,0.7756161093711853,augmented,True,train
+Road Issues/Damaged Road issues/images-38_jpg.rf.75371b41c7d1b9e70aabdb0ba5312575.jpg,damaged_road,mixed_issues,0.7746778130531311,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003809-366_jpg.rf.0fd2036d3986ec0c87a0191d94718ee7.jpg,vandalism,broken_road_sign,0.7712847590446472,clean,True,train
+Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues/40-7329429--74-1404045_A3_jpg.rf.30c4cea51ca24f5bc52f987cfd0c710a.jpg,littering_garbage,broken_road_sign,0.7708314061164856,severe_artifact,False,train
+Road Issues/Pothole Issues/197_jpg.rf.26c122eb10f942acf68fff4e0580db45.jpg,pothole,damaged_road,0.770285964012146,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2692173204742706378_jpg.rf.5fa1bd06a5dbe77197e7fb7861bc103b.jpg,vandalism,broken_road_sign,0.7700549960136414,augmented,False,train
+Road Issues/Mixed Issues/292_jpg.rf.5735dd31b79a691bfe49ee9e8a121568.jpg,mixed_issues,damaged_road,0.7685825228691101,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003801-860_jpg.rf.678a75ca7bc0494ede5d6426b988a0db.jpg,vandalism,broken_road_sign,0.767292320728302,severe_artifact,True,train
+Road Issues/Broken Road Sign Issues/IMG_8837_jpg.rf.5f29d408404a1ceba3f686ac9a29ab4c.jpg,broken_road_sign,vandalism,0.7662889361381531,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_122659_jpg.rf.d283849e83448e09dec6ac1a9ec57397.jpg,vandalism,broken_road_sign,0.7604362368583679,clean,False,train
+Road Issues/Pothole Issues/164_jpg.rf.96206448648c4940d114367b03ef2c12.jpg,pothole,damaged_road,0.7562536001205444,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2739625657261835730_jpg.rf.ba43fb987fe2541a758fa301e7bc57c5.jpg,vandalism,broken_road_sign,0.7536419630050659,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_669_jpg.rf.cb491de8a809c2879b91a42aa24b3aa3.jpg,vandalism,illegal_parking,0.7523602843284607,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_150833_jpg.rf.59baa752c7bcdda5996d5f9e99f089a0.jpg,vandalism,broken_road_sign,0.7515496611595154,clean,False,train
+Road Issues/Pothole Issues/483_jpg.rf.29510ce785d567155a0d64ed375fc925.jpg,pothole,damaged_road,0.7514345645904541,augmented,False,train
+Road Issues/Damaged Road issues/369_jpg.rf.6d9d8c55f6f024f6f78451be00183dbe.jpg,damaged_road,pothole,0.749341607093811,severe_artifact,False,train
+Road Issues/Damaged Road issues/A-Scientific-Study-Of-Road-Humps_jpg.rf.06d177599a12b3e0a590572000512a4b.jpg,damaged_road,pothole,0.7489742040634155,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8991_jpg.rf.7b35e56fad0fc6969ca53c91e2e2181a.jpg,broken_road_sign,vandalism,0.7451164722442627,augmented,False,train
+Road Issues/Pothole Issues/461_jpg.rf.9a0e312550174d98e0d4eab037c35a4f.jpg,pothole,mixed_issues,0.7447041869163513,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8740_jpg.rf.6c31085e6fad3393c5f3aa5da2fd21ad.jpg,broken_road_sign,vandalism,0.7427290678024292,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8983_jpg.rf.5ba10f5448884b86497283a6b554a5ef.jpg,broken_road_sign,vandalism,0.7384952902793884,augmented,True,train
+Road Issues/Pothole Issues/130_jpg.rf.295ae6869c70ea1dc44a760f09d32ec5.jpg,pothole,damaged_road,0.7373812794685364,augmented,False,train
+Road Issues/Pothole Issues/266_jpg.rf.8d1e20b47e51164de580281790f3a071.jpg,pothole,mixed_issues,0.7295817732810974,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2688011970257294529_jpg.rf.797a39d2fe4a6cd81cbd43a9ff6f3bd7.jpg,vandalism,illegal_parking,0.7288132905960083,clean,False,train
+Road Issues/Pothole Issues/551_jpg.rf.3ffa00f3d68c8f68e190ccd6b3908310.jpg,pothole,damaged_road,0.7275995016098022,severe_artifact,False,train
+Road Issues/Pothole Issues/476_jpg.rf.7595228f82e43ac699fbf827fc44a58c.jpg,pothole,mixed_issues,0.7274050116539001,augmented,False,train
+Road Issues/Pothole Issues/472_jpg.rf.0c7c6c9cb9f9105f42cf5e828b73ffd1.jpg,pothole,damaged_road,0.7269682884216309,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775447451428965780_jpg.rf.471f8f84981fbe91e81ed0b6a38491e7.jpg,vandalism,broken_road_sign,0.7267898321151733,clean,False,train
+Road Issues/Pothole Issues/237_jpg.rf.2d5c8c81d497b1d63fe15bb8f3689876.jpg,pothole,damaged_road,0.7255685925483704,augmented,False,train
+Road Issues/Pothole Issues/152_jpg.rf.3ae602e2d7b159ab776fca9db222f373.jpg,pothole,damaged_road,0.7231188416481018,augmented,False,train
+Road Issues/Mixed Issues/565_jpg.rf.29be301f597f49a9c8f7289cb78e7a7d.jpg,mixed_issues,pothole,0.7212561368942261,augmented,False,train
+Road Issues/Pothole Issues/511_jpg.rf.121d22127986f6783d50fc147673c8eb.jpg,pothole,damaged_road,0.7196013331413269,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_0233_JPG_jpg.rf.e8ab17b4834bb78a667e1343a95b1a28.jpg,vandalism,broken_road_sign,0.7188271880149841,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_458_jpg.rf.c7329b2c36d46ebd0277e36a71cad314.jpg,vandalism,broken_road_sign,0.717498242855072,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775447259388448293_jpg.rf.304939908132f4aff204e951779065e7.jpg,vandalism,broken_road_sign,0.7167783379554749,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2701308799103364985_jpg.rf.6ad6c6a8dbf1feebadfade2b77284c34.jpg,vandalism,broken_road_sign,0.7154808640480042,clean,False,train
+Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues/34-1014298--118-3230196_A1_jpg.rf.41a074792ffc675b3764f3a0a20d72f6.jpg,littering_garbage,illegal_parking,0.7111160755157471,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_032219_jpg.rf.e5c4b744f93446b19e94ff5003536a62.jpg,vandalism,broken_road_sign,0.7110036015510559,clean,False,train
+Road Issues/Damaged Road issues/332_jpg.rf.9af4f010300d1101d338d7f919f337cb.jpg,damaged_road,mixed_issues,0.7078192234039307,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8718_jpg.rf.0a8b6d3f3eb160d139e11b6b8049db53.jpg,broken_road_sign,vandalism,0.7072385549545288,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-7-_jpg.rf.cf0c34545d186798978ad5d9ef536b3b.jpg,vandalism,illegal_parking,0.7057622075080872,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2702280947207113348_jpg.rf.e161b9288a58029eb7a7f9e90e4172ff.jpg,vandalism,broken_road_sign,0.6976286172866821,clean,False,train
+Road Issues/Damaged Road issues/30mm-rubber-road-speed-hump-500x500_jpeg_jpg.rf.2f6f73070bff4d227d7144b04c29cb22.jpg,damaged_road,pothole,0.6971660256385803,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180726_122206_jpg.rf.4d49d9d7cab2ec8aa9711c0cd1642c3a.jpg,vandalism,broken_road_sign,0.6923673748970032,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180721_090047_jpg.rf.c5becbf7ed20bec9048a14dede9eac03.jpg,vandalism,broken_road_sign,0.6907099485397339,clean,False,train
+Road Issues/Pothole Issues/75_jpg.rf.3457b05b25ad6489032d15dba5b2e2d7.jpg,pothole,damaged_road,0.6903930902481079,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8907_jpg.rf.1c5327f8160b096b00e59ac7e41ab0df.jpg,broken_road_sign,vandalism,0.6886283755302429,augmented,True,train
+Road Issues/Broken Road Sign Issues/IMG_8834_jpg.rf.d05a53220c095a10f6388dbcc3dce6a6.jpg,broken_road_sign,vandalism,0.6880897283554077,severe_artifact,False,train
+Road Issues/Mixed Issues/502_jpg.rf.1d2f4e7104c120d5741b4d7e6f136b6e.jpg,mixed_issues,pothole,0.6860800385475159,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003756-462_jpg.rf.24a4309abfe1c809e7c90155ce3d00ba.jpg,vandalism,broken_road_sign,0.6828755736351013,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-39-_jpg.rf.28bd1676579b138a1097ed0758de5a2c.jpg,vandalism,broken_road_sign,0.6818580627441406,clean,True,train
+Road Issues/Illegal Parking Issues/car-parking-across-car-space-lines_jpg.rf.85494fa063260cfa8f916ac587a10346.jpg,illegal_parking,pothole,0.6814669966697693,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776560505289259081_jpg.rf.09a5181d39d0ffa6d6ae1e7b6f909de7.jpg,vandalism,broken_road_sign,0.6793582439422607,augmented,True,train
+Road Issues/Broken Road Sign Issues/0_Screenshot-156_result_jpg.rf.2630be58b28978de6e5cdf12d5cf343d.jpg,broken_road_sign,vandalism,0.6787632703781128,augmented,False,train
+Road Issues/Pothole Issues/177_jpg.rf.c7c52c49f35da19ee4929adb8e101a0c.jpg,pothole,illegal_parking,0.6768988966941833,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776592692153291780_jpg.rf.48a456d774316a608b856d8db33aa825.jpg,vandalism,broken_road_sign,0.67659991979599,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775442224352967404_jpg.rf.18541172eb9eedf265ba6af667057b53.jpg,vandalism,illegal_parking,0.6738976240158081,severe_artifact,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-81-_jpg.rf.19c2c0506c693fa08f39ea4e0b816915.jpg,vandalism,broken_road_sign,0.6733439564704895,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-55-_jpg.rf.b83a7ae667735381ce30db2e43169494.jpg,vandalism,broken_road_sign,0.6711857318878174,clean,False,train
+Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues/40-7396433--74-1670454_A3_jpg.rf.2e3471ead6e2a299d715ea604e5dc68a.jpg,littering_garbage,broken_road_sign,0.6695193648338318,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_150828_jpg.rf.5d010f00ba66a25561ea67ef32b2dadc.jpg,vandalism,broken_road_sign,0.6688199639320374,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_250_jpg.rf.7b2f46e9e534c26cd094ecc81b622f7c.jpg,vandalism,broken_road_sign,0.667526364326477,clean,True,train
+Road Issues/Damaged Road issues/564_jpg.rf.70933acb30461e84b71a77b35c2e5f70.jpg,damaged_road,pothole,0.6674792766571045,augmented,False,train
+Road Issues/Damaged Road issues/fibre-road-hump_jpg.rf.074712fd51b9028915f3164b321da1e2.jpg,damaged_road,pothole,0.6666982173919678,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9022_jpg.rf.1a87b028ba09154aea6bba60e5234804.jpg,broken_road_sign,vandalism,0.6665222644805908,augmented,False,train
+Road Issues/Mixed Issues/58_jpg.rf.a0a1d669f11fff10310654ea9b0a0729.jpg,mixed_issues,damaged_road,0.6645147800445557,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180811_084250_jpg.rf.13391f620d2fdd1b7e1bba8d3135c573.jpg,vandalism,broken_road_sign,0.6626940369606018,severe_artifact,False,train
+Road Issues/Pothole Issues/322_jpg.rf.48eef2bef709ded672ee5743c5d4a6fd.jpg,pothole,mixed_issues,0.6620969176292419,augmented,False,train
+Road Issues/Pothole Issues/514_jpg.rf.12130cf5040f0c1fc65a58af5e62860b.jpg,pothole,damaged_road,0.661351203918457,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003753-297_jpg.rf.a22599aca1f2413cce24fbc8828437f7.jpg,vandalism,broken_road_sign,0.6609029769897461,severe_artifact,True,train
+Road Issues/Broken Road Sign Issues/IMG_8116_jpg.rf.576f8b52cb084d0ab50afc4297bdd146.jpg,broken_road_sign,vandalism,0.6594556570053101,severe_artifact,False,train
+Road Issues/Broken Road Sign Issues/IMG_9239_jpg.rf.5650cb5c9a5a2252e52968359eef6f8f.jpg,broken_road_sign,vandalism,0.6582862138748169,augmented,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_830_jpg.rf.0f974987825d31f1e7f0da43ca4eb3d3.jpg,vandalism,damaged_road,0.6574013829231262,clean,False,train
+Road Issues/Damaged Road issues/images-26_jpg.rf.3e5b3457a75607ec0cd35ad27536e7f9.jpg,damaged_road,pothole,0.6562340259552002,augmented,False,train
+Road Issues/Pothole Issues/135_jpg.rf.3d6c1a6cc72abc463a1429b0ed60b53d.jpg,pothole,damaged_road,0.6561530828475952,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180720_124211_jpg.rf.13d2eb47ca65f87513cab8dd4da65762.jpg,vandalism,illegal_parking,0.6557374596595764,clean,False,train
+Road Issues/Illegal Parking Issues/2017-02-03-image-9_jpg.rf.42dad05c291e5b5ef4e87d9225083ee0.jpg,illegal_parking,vandalism,0.6541479229927063,clean,False,train
+Road Issues/Pothole Issues/27_jpg.rf.1e46394fd43f938937c2358246512e69.jpg,pothole,damaged_road,0.6536739468574524,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2700644468418552499_jpg.rf.8f2b58dcd4a39adce47f2938dbc0dd79.jpg,vandalism,broken_road_sign,0.6527901291847229,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_9044_jpg.rf.42fa6dd46f841039696cb1eafa992012.jpg,broken_road_sign,vandalism,0.6492552757263184,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8717_jpg.rf.a971fc3a5a8948e325dbaf758b6fecb7.jpg,broken_road_sign,illegal_parking,0.648254930973053,augmented,True,train
+Road Issues/Damaged Road issues/344_jpg.rf.562c79e63477ead55d9a5de752edbcea.jpg,damaged_road,mixed_issues,0.6471163630485535,augmented,False,train
+Road Issues/Mixed Issues/477_jpg.rf.1e8027ee91a628fad708af0b3839058f.jpg,mixed_issues,pothole,0.6443954110145569,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_826_jpg.rf.fb2083267d1b1744bf11d552676f42b0.jpg,vandalism,broken_road_sign,0.6440668702125549,severe_artifact,True,train
+Road Issues/Damaged Road issues/Speed-Humps-1-510x320_jpeg_jpg.rf.3c32e3956538ed39e199135768b355a4.jpg,damaged_road,pothole,0.6427615880966187,augmented,False,train
+Road Issues/Pothole Issues/155_jpg.rf.521b87505974a106bc003e5600ade790.jpg,pothole,damaged_road,0.6426329612731934,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8944_jpg.rf.528a91f36b36cf223079ab9b66513032.jpg,broken_road_sign,vandalism,0.6396600604057312,augmented,False,train
+Road Issues/Illegal Parking Issues/2012-09-11_16_48_36_jpg.rf.133f6cd91b5717810972a516ab9f1a36.jpg,illegal_parking,damaged_road,0.6395485401153564,augmented,False,train
+Road Issues/Pothole Issues/91_jpg.rf.1cfd0faf0d08ac467a7736c19daf1923.jpg,pothole,damaged_road,0.6368741989135742,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_150928_jpg.rf.e29b37ca956fece817716a17bcac9d6a.jpg,vandalism,broken_road_sign,0.6358877420425415,clean,False,train
+Road Issues/Pothole Issues/438_jpg.rf.35af2f7f0e16b63563c3b50676ce5c58.jpg,pothole,damaged_road,0.6358860731124878,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2699055979932079770_jpg.rf.232793d07a767b467833e126e0e4ae35.jpg,vandalism,illegal_parking,0.6358402371406555,clean,True,train
+Road Issues/Pothole Issues/372_jpg.rf.846e5e5b974b8f2db5f626ff1306d244.jpg,pothole,mixed_issues,0.6348681449890137,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180810_091819_jpg.rf.efc54520f83d84ddbe36a3b308490fd8.jpg,vandalism,broken_road_sign,0.6322002410888672,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180719_142955_jpg.rf.5aed2529ebe9c752a0a43546a587877a.jpg,vandalism,illegal_parking,0.6251599788665771,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2704851591751901608_jpg.rf.a55ac5912b99982d4d70ac9ff997d09a.jpg,vandalism,broken_road_sign,0.6219125390052795,clean,False,train
+Road Issues/Illegal Parking Issues/2013-02-22_07_40_01_jpg.rf.d788ab7cded10fed029feb3dc1254706.jpg,illegal_parking,vandalism,0.6191610097885132,augmented,False,train
+Road Issues/Pothole Issues/121_jpg.rf.0f734e0cd586f66741ff7d28dcd4b115.jpg,pothole,damaged_road,0.6189329028129578,augmented,False,train
+Road Issues/Pothole Issues/460_jpg.rf.29c326f66567a4020c4ff523f9ace707.jpg,pothole,damaged_road,0.6171454191207886,severe_artifact,False,train
+Road Issues/Pothole Issues/612_jpg.rf.3b28f013ba8555919b48ddc0153541f1.jpg,pothole,mixed_issues,0.6133978962898254,augmented,False,train
+Road Issues/Damaged Road issues/speed-hump-silver-car-1_jpg.rf.20a3851dfe8a97ce3ccc1d865c4c84ee.jpg,damaged_road,pothole,0.6123228669166565,augmented,False,train
+Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues/40-7842276--74-1746741_A2_jpg.rf.bbfb0b3fa61786fd59e80c084aaec8fc.jpg,littering_garbage,illegal_parking,0.6082441806793213,clean,False,train
+Road Issues/Damaged Road issues/BrentwoodTN_unknown_jpg.rf.5af01aaccb4104a4c87ff5a2df34d7bd.jpg,damaged_road,mixed_issues,0.6065698862075806,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_626_jpg.rf.d64d713c4c3e95363c7a0fb3a3311b6a.jpg,vandalism,illegal_parking,0.6053716540336609,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_537_jpg.rf.01aaaa1347b3e529a1458b0eccbfe944.jpg,vandalism,broken_road_sign,0.6044870615005493,clean,True,train
+Road Issues/Pothole Issues/479_jpg.rf.dcd86389097de12f5b92a2295887b55e.jpg,pothole,damaged_road,0.6044061183929443,severe_artifact,False,train
+Road Issues/Mixed Issues/566_jpg.rf.1b1bf3ffff272eb312ea6dc3a39f2761.jpg,mixed_issues,damaged_road,0.6031254529953003,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2693202641841828601_jpg.rf.7edb29f581b67ae2235f306fea3bfdc1.jpg,vandalism,broken_road_sign,0.6030760407447815,clean,True,train
+Road Issues/Pothole Issues/71_jpg.rf.4cc4225e71d1e06eeaf26957fad143f4.jpg,pothole,mixed_issues,0.5994842052459717,augmented,False,train
+Road Issues/Pothole Issues/531_jpg.rf.5a2366d30d837fc8d4c433d7a5f6a3ad.jpg,pothole,mixed_issues,0.5980679988861084,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776808859996066948_jpg.rf.187557770471be56dfa2761290c16b14.jpg,vandalism,broken_road_sign,0.597484827041626,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180713_104900_jpg.rf.76fa9bc4c74868352b2507b7a1a912e9.jpg,vandalism,illegal_parking,0.5961905717849731,severe_artifact,False,train
+Road Issues/Pothole Issues/550_jpg.rf.02563e150aa79f97991a9dd384fa39d2.jpg,pothole,damaged_road,0.5925471186637878,augmented,False,train
+Road Issues/Pothole Issues/211_jpg.rf.18d9e3b1ffb90bf2e60ef7d0db780138.jpg,pothole,mixed_issues,0.5919917821884155,augmented,False,train
+Road Issues/Damaged Road issues/co-speed-hump-milkwood-road-april_jpg.rf.a3f4d27a8524a31661383b9645f344de.jpg,damaged_road,pothole,0.591819167137146,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-100-_jpg.rf.516df662a4608cc96f97c00b79ac6c25.jpg,vandalism,broken_road_sign,0.5917955040931702,clean,False,train
+Road Issues/Mixed Issues/558_jpg.rf.0d278927b1528dc63bd256144285e3cf.jpg,mixed_issues,damaged_road,0.5910793542861938,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180714_102404_jpg.rf.a87cbeb9cbae23a0baf9fa1f9c7d8891.jpg,vandalism,illegal_parking,0.5900733470916748,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_121233_jpg.rf.c896b813f1aa23d2f19207acbebb8bbd.jpg,vandalism,broken_road_sign,0.5900610685348511,clean,False,train
+Road Issues/Illegal Parking Issues/parking-metropolis-parking-problems-aerial-footage-112134926_iconl_jpeg.rf.9f7451fe5fbc50f4ef64a9abde7a6191.jpg,illegal_parking,vandalism,0.5889707803726196,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003802-052_jpg.rf.31c722a7105c5ac2905e2cbbd598a05d.jpg,vandalism,illegal_parking,0.5883108377456665,clean,True,train
+Road Issues/Pothole Issues/579_jpg.rf.39b2b6700c6188532e4f4f3dca8c3751.jpg,pothole,mixed_issues,0.5881317257881165,augmented,False,train
+Road Issues/Damaged Road issues/istockphoto-682658696-612x612_jpg.rf.08fbac0c68e0627c6d4f0a6289e8163d.jpg,damaged_road,illegal_parking,0.5875084400177002,watermarked,False,train
+Road Issues/Damaged Road issues/384_jpg.rf.6a66832fcd23e2710bd924850d7c5026.jpg,damaged_road,pothole,0.5874852538108826,augmented,False,train
+Road Issues/Pothole Issues/321_jpg.rf.33ca18b8c45a3132791f15f89a6717cd.jpg,pothole,damaged_road,0.5864619016647339,augmented,False,train
+Road Issues/Damaged Road issues/427_jpg.rf.49e8c757e14c0ed73417897756635f76.jpg,damaged_road,pothole,0.5838508009910583,augmented,False,train
+Road Issues/Pothole Issues/192_jpg.rf.52f730ce26299bcda630b5ecbfd0d9a4.jpg,pothole,mixed_issues,0.5836506485939026,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_033353_jpg.rf.25c7f45d159fc0644e94b1c311e61598.jpg,vandalism,broken_road_sign,0.5823104381561279,clean,False,train
+Road Issues/Pothole Issues/212_jpg.rf.e3064ea3a8d11fdf270d58e0200ccefa.jpg,pothole,damaged_road,0.5808170437812805,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8672_jpg.rf.4cdfc0b6bdfc58b048c94b7bec1f233e.jpg,broken_road_sign,vandalism,0.5781833529472351,augmented,False,train
+Road Issues/Pothole Issues/100_jpg.rf.007bfbb6df4e5d8fcb83ce77f63fb11c.jpg,pothole,damaged_road,0.577335774898529,augmented,False,train
+Road Issues/Pothole Issues/223_jpg.rf.0778dc71da8d39bd0e60864da1ddef90.jpg,pothole,damaged_road,0.5762308239936829,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003754-475_jpg.rf.11d367ca5eb1b617c50322c2cac5a0cd.jpg,vandalism,broken_road_sign,0.5748927593231201,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_8671_jpg.rf.329ea2bade32e49c06465a106595505e.jpg,broken_road_sign,vandalism,0.5745742917060852,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_8909_jpg.rf.9a3a04c8f0dba129ba7ab86be1afac71.jpg,broken_road_sign,vandalism,0.5707730650901794,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/antarafoto-mural-kritisi-kpk-di-bandung-300821-na-6_jpg.rf.c30fb903eac3a9132d341086357dc671.jpg,vandalism,broken_road_sign,0.5690426230430603,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_8985_jpg.rf.9de6c68aab71cdb2993d5afed478ba10.jpg,broken_road_sign,vandalism,0.5620580315589905,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180713_104848_jpg.rf.907f933ab098e532f1cc0481359a261c.jpg,vandalism,broken_road_sign,0.560506284236908,severe_artifact,False,train
+Road Issues/Pothole Issues/142_jpg.rf.0f6caee7523439c1d61094c76eea4d3f.jpg,pothole,mixed_issues,0.559829831123352,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9029_jpg.rf.0a7cf20e94b5066ce98b0db63f71d055.jpg,broken_road_sign,vandalism,0.5593358874320984,augmented,False,train
+Road Issues/Pothole Issues/258_jpg.rf.16656ed257c88ef468538fead625b771.jpg,pothole,damaged_road,0.5586521029472351,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_0232_JPG_jpg.rf.04fe7a49d031948cab2215aaadc5350a.jpg,vandalism,broken_road_sign,0.5577484369277954,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775439631744686074_jpg.rf.4bb688eddacd99af8170023f33afdfc4.jpg,vandalism,broken_road_sign,0.5573945045471191,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180714_102952_jpg.rf.f97a666a897b9c507ab7073633ce9e46.jpg,vandalism,broken_road_sign,0.5555712580680847,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2775439975534974239_jpg.rf.49ae8735184e819c2a297045cbd5a272.jpg,vandalism,broken_road_sign,0.5541315078735352,clean,False,train
+Road Issues/Broken Road Sign Issues/IMG_9006_jpg.rf.b005c71f01c988c19790a72d55fddb23.jpg,broken_road_sign,illegal_parking,0.5540586709976196,augmented,False,train
+Road Issues/Pothole Issues/199_jpg.rf.02344567098f019d540fc0fe061df29e.jpg,pothole,damaged_road,0.5539658665657043,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2692858576198435817_jpg.rf.509b3c7a2f84077f105f0f9617d77d7b.jpg,vandalism,broken_road_sign,0.5531060695648193,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003807-805_jpg.rf.727c01be60013c61e938b9166389af4c.jpg,vandalism,broken_road_sign,0.5476405024528503,clean,True,train
+Road Issues/Pothole Issues/491_jpg.rf.2dabb1634e1e2f543f4bb62fb78f7d8a.jpg,pothole,damaged_road,0.5473783612251282,severe_artifact,False,train
+Road Issues/Damaged Road issues/581_jpg.rf.24acbf47e4fbee4a08f60326f22dce6c.jpg,damaged_road,pothole,0.5468829870223999,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_331_jpg.rf.c923f966daf22b3b49e516fd31d038e5.jpg,vandalism,broken_road_sign,0.5450146794319153,clean,False,train
+Road Issues/Pothole Issues/611_jpg.rf.26e9e2b3c5f36359456c898b997fe28b.jpg,pothole,damaged_road,0.5410981774330139,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-16-_jpg.rf.0b8a8735a3444a1dc2cb5352eb8c61d2.jpg,vandalism,broken_road_sign,0.53879314661026,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180713_110059_jpg.rf.91305dc032569c9ea6586bba07479863.jpg,vandalism,broken_road_sign,0.5386933088302612,clean,False,train
+Road Issues/Illegal Parking Issues/2012-12-11_18_56_11_jpg.rf.b524bebb60fed5fb94c953d77119934d.jpg,illegal_parking,pothole,0.5386614203453064,augmented,False,train
+Road Issues/Pothole Issues/345_jpg.rf.c2a34ebce1295796963b2fddc43d9028.jpg,pothole,damaged_road,0.5368362665176392,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-15-_jpg.rf.5b1cd16d0e72849c456b18059050d0d4.jpg,vandalism,broken_road_sign,0.5367892384529114,severe_artifact,False,train
+Road Issues/Damaged Road issues/images-8_jpg.rf.23302cf3540cc86989341a1ec0eafb16.jpg,damaged_road,pothole,0.5361900925636292,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-22-_jpg.rf.d1ed3cf2f72b9d2b32edf43313f0bcc1.jpg,vandalism,broken_road_sign,0.5354841947555542,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/RZegjwuZ-vandalisme_jpg.rf.b771cba8a86347faa5068517b426a90c.jpg,vandalism,illegal_parking,0.5333487391471863,severe_artifact,False,train
+Road Issues/Pothole Issues/83_jpg.rf.77675d395ca01326a0569354d574f167.jpg,pothole,damaged_road,0.5302721261978149,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9031_jpg.rf.2a6f0cc09196650f491baa1299e5a2bc.jpg,broken_road_sign,vandalism,0.5294016599655151,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003813-679_jpg.rf.c084ed0a6aadf316bbb2bde5c2339fca.jpg,vandalism,broken_road_sign,0.5281688570976257,clean,True,train
+Road Issues/Pothole Issues/441_jpg.rf.1e30cd0174cc64f2020e8182af8e2288.jpg,pothole,damaged_road,0.5267093777656555,augmented,False,train
+Road Issues/Pothole Issues/336_jpg.rf.27b2fe93d6a4dc80f460f173e277bd62.jpg,pothole,damaged_road,0.5263963937759399,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-71-_jpg.rf.f14e10de5f498736afdd8afb9ab4f0cf.jpg,vandalism,broken_road_sign,0.5259343981742859,clean,False,train
+Road Issues/Pothole Issues/217_jpg.rf.2a1f3eded5607ef440859b21a667edad.jpg,pothole,damaged_road,0.5255147218704224,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_191_jpg.rf.b10eaa4fd3d2164445ef03de36c322b0.jpg,vandalism,damaged_road,0.5251455903053284,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003752-953_jpg.rf.232fae62ec6a93becc6374208c12bdb1.jpg,vandalism,illegal_parking,0.5224213004112244,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180810_090618_jpg.rf.4777a2306b031eb0eccda624f8f63871.jpg,vandalism,mixed_issues,0.5146589279174805,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2701873352211801320_jpg.rf.0aec10350f64ffe4da6adcf9aa66289e.jpg,vandalism,broken_road_sign,0.510992169380188,clean,True,train
+Road Issues/Pothole Issues/28_jpg.rf.195039f0e63985ad0653e26599132cdc.jpg,pothole,damaged_road,0.5093007683753967,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/D9AEF2EF-4100-4C2B-B0FC-2E5104C48D6D_jpeg_jpg.rf.0d92ad410f23bea2617f03022a99a467.jpg,vandalism,illegal_parking,0.5084744095802307,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_150507_jpg.rf.1e2a4f500e5245930f1df713ce8be6c8.jpg,vandalism,illegal_parking,0.506833016872406,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180721_091635_jpg.rf.055209797e4da1e16edb965e67d76272.jpg,vandalism,broken_road_sign,0.5055558085441589,clean,False,train
+Road Issues/Pothole Issues/302_jpg.rf.12c17f3ad1b53c8bfae6d2e2427006ef.jpg,pothole,damaged_road,0.5054833889007568,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_0035_JPG_jpg.rf.ce950af8ce5811d1962a8d1747b00670.jpg,vandalism,mixed_issues,0.5040515065193176,clean,False,train
+Road Issues/Illegal Parking Issues/AdobeStock_399405401_jpeg.rf.02a410708ac253f90bc032d267d01c27.jpg,illegal_parking,damaged_road,0.5026712417602539,watermarked,False,train
+Road Issues/Broken Road Sign Issues/IMG_8963_jpg.rf.3e38283cd7001705d74bcf83b756ac62.jpg,broken_road_sign,illegal_parking,0.5024186372756958,augmented,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_033637_jpg.rf.c6cc40c22dc67ec070f8a9e4accc5b23.jpg,vandalism,broken_road_sign,0.5022683143615723,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2765856182523839253_jpg.rf.fd9ad4b2f21194b35a8040a61b36a9d2.jpg,vandalism,broken_road_sign,0.5022274255752563,clean,True,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/image_165_jpeg_jpg.rf.afd796f5ac09ea1e43811f74299b5dc4.jpg,vandalism,broken_road_sign,0.5022239685058594,clean,True,train
+Road Issues/Pothole Issues/193_jpg.rf.5d3a1508c1d99f24f5f09edf8dda4b01.jpg,pothole,damaged_road,0.5017460584640503,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_122509_jpg.rf.4b10640b4b28e366b277f5771335ad89.jpg,vandalism,broken_road_sign,0.5008497834205627,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_1254_jpg.rf.468ae980083698f9209bec7cbd590e94.jpg,vandalism,broken_road_sign,0.4975791871547699,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2776963651234465197_jpg.rf.aecfa81dbaf1760cfec489dda7a2e7a6.jpg,vandalism,mixed_issues,0.4975354075431824,clean,True,train
+Road Issues/Mixed Issues/88_jpg.rf.620b1c676514de63a16b4e11663d3d9a.jpg,mixed_issues,damaged_road,0.49703341722488403,augmented,False,train
+Road Issues/Pothole Issues/49_jpg.rf.82137657ab71a0b6b477fbe3e3a29939.jpg,pothole,damaged_road,0.49631959199905396,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180810_090555_jpg.rf.b5b5702cc21e8d99a8d1e3f61b521424.jpg,vandalism,broken_road_sign,0.49554672837257385,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_031055_jpg.rf.00ca2e81c9011fe80374b6a543670bb2.jpg,vandalism,broken_road_sign,0.4950866103172302,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003801-165_jpg.rf.9e1046558b51381987d784bd9558da12.jpg,vandalism,broken_road_sign,0.49467554688453674,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2771976304662039417_jpg.rf.bd378951df726f79721cfa1bd6167905.jpg,vandalism,damaged_road,0.49399808049201965,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180723_145624_jpg.rf.9c215f07935ea494e1d03c3c51969983.jpg,vandalism,illegal_parking,0.4922916889190674,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180713_111517_jpg.rf.541c314277afb83093b61abd881f467f.jpg,vandalism,broken_road_sign,0.48678746819496155,clean,False,train
+Road Issues/Damaged Road issues/photographed-closeup-road-marking-located-260nw-485693611_jpeg_jpg.rf.425b99cf9596949534bc78299f2ebb3a.jpg,damaged_road,pothole,0.4825192093849182,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2754829472525039835_jpg.rf.fed67da6aeb9a964c04b8372dcc281bd.jpg,vandalism,pothole,0.48237454891204834,augmented,False,train
+Road Issues/Damaged Road issues/thumb_jpg.rf.17667f40270a49d42e168c8379c90982.jpg,damaged_road,pothole,0.47956418991088867,augmented,False,train
+Road Issues/Mixed Issues/295_jpg.rf.3e8bf9a37d41c86340988d54e483b719.jpg,mixed_issues,pothole,0.4794824719429016,augmented,False,train
+Road Issues/Pothole Issues/3_jpg.rf.3f604b8945f2f4bc0a4920567ae77123.jpg,pothole,vandalism,0.4789520800113678,augmented,False,train
+Road Issues/Pothole Issues/293_jpg.rf.41957a732006bb804403231ebd766e64.jpg,pothole,mixed_issues,0.47855615615844727,augmented,False,train
+Road Issues/Broken Road Sign Issues/IMG_9267_jpg.rf.10532b881b88a8f61e8f3c9a89211d12.jpg,broken_road_sign,vandalism,0.4775673449039459,augmented,False,train
+Road Issues/Pothole Issues/14_jpg.rf.698e0e3c3dd3e55e9132960904099580.jpg,pothole,illegal_parking,0.4740963578224182,augmented,False,train
+Road Issues/Damaged Road issues/69086441_jpeg_jpg.rf.2cbbc87366378a961f4488990f292962.jpg,damaged_road,illegal_parking,0.4728759825229645,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20100101_032301_jpg.rf.923b08edda9772c55e97ba84f14fb00c.jpg,vandalism,broken_road_sign,0.46705347299575806,severe_artifact,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/1221666_720_jpg.rf.471d0f9f48eabb68d0a31120d0c6d542.jpg,vandalism,broken_road_sign,0.46695616841316223,clean,False,train
+Road Issues/Pothole Issues/52_jpg.rf.c19caa7135a7632629fed605a41847e5.jpg,pothole,mixed_issues,0.43752384185791016,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180719_123848_jpg.rf.2929773f69319672d55e0d4c0c4aaaa3.jpg,vandalism,illegal_parking,0.4369019865989685,clean,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/2754613434636078418_jpg.rf.67fbaef1c82202a9081a88b21ff4083c.jpg,vandalism,pothole,0.4287686049938202,severe_artifact,False,train
+Road Issues/Pothole Issues/546_jpg.rf.64a4b620026718a0d701be709444cb62.jpg,pothole,damaged_road,0.4194030165672302,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/IMG_20180724_145832_jpg.rf.1934d106c51fdfd35a0bf7a339121702.jpg,vandalism,broken_road_sign,0.39895835518836975,severe_artifact,False,train
+Road Issues/Damaged Road issues/62926713_jpeg_jpg.rf.25fd6118cfc2665de8398f4992784be8.jpg,damaged_road,mixed_issues,0.3756422996520996,augmented,False,train
+Public Cleanliness + Environmental Issues/Vandalism Issues/images-2024-07-07T003812-339_jpg.rf.c9fa77a8101f8ba55e75adf84eafd3d3.jpg,vandalism,illegal_parking,0.3712855875492096,clean,False,train

@@ -1,0 +1,10 @@
+{
+  "member": "Herath",
+  "model": "Depth-Anything-V2-Small",
+  "hf_id": "depth-anything/Depth-Anything-V2-Small-hf",
+  "n_images": 484,
+  "note": "Relative depth only. Not centimetre pothole depth.",
+  "mean_damage_area_ratio": 0.35679245345410787,
+  "mean_obstruction_ratio": 0.33156356601347275,
+  "mean_rel_depth_contrast": 0.27198159860253784
+}

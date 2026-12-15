@@ -1,0 +1,94 @@
+{
+  "member": "IT25102547 Weerasinghe R. A.",
+  "model": "sklearn DecisionTreeClassifier / RandomForestClassifier",
+  "features_quality": [
+    "brightness_mean",
+    "dark_frac",
+    "laplacian_var",
+    "content_frac",
+    "overlay_score",
+    "overlay_flag",
+    "gps_missing"
+  ],
+  "not_used": [
+    "gps_lat",
+    "gps_lon",
+    "width",
+    "height"
+  ],
+  "validation": "fit train eval_primary; select by val macro-F1; test once",
+  "n_train": 2893,
+  "n_val": 667,
+  "n_test": 447,
+  "winner": "H_gridsearch_rf_3fold",
+  "winner_val_macro_f1": 0.4980405488411241,
+  "winner_val_accuracy": 0.8515742128935532,
+  "test_macro_f1": 0.5095732567543432,
+  "test_accuracy": 0.8411633109619687,
+  "fonseka_test_macro_f1": 0.3728,
+  "heuristic_test_macro_f1": 0.2238,
+  "test_report": {
+    "littering_garbage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 132.0
+    },
+    "vandalism": {
+      "precision": 0.7922705314009661,
+      "recall": 0.9010989010989011,
+      "f1-score": 0.8431876606683805,
+      "support": 182.0
+    },
+    "broken_road_sign": {
+      "precision": 0.8703703703703703,
+      "recall": 0.6911764705882353,
+      "f1-score": 0.7704918032786885,
+      "support": 68.0
+    },
+    "damaged_road": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1-score": 0.3333333333333333,
+      "support": 10.0
+    },
+    "illegal_parking": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "mixed_issues": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "pothole": {
+      "precision": 0.5961538461538461,
+      "recall": 0.6458333333333334,
+      "f1-score": 0.62,
+      "support": 48.0
+    },
+    "accuracy": 0.8411633109619687,
+    "macro avg": {
+      "precision": 0.6083992497035975,
+      "recall": 0.4911583864314957,
+      "f1-score": 0.5095732567543432,
+      "support": 447.0
+    },
+    "weighted avg": {
+      "precision": 0.8366751823613997,
+      "recall": 0.8411633109619687,
+      "f1-score": 0.829858904245927,
+      "support": 447.0
+    }
+  },
+  "grid_best_params": {
+    "class_weight": "none",
+    "max_depth": "none",
+    "min_samples_leaf": 1,
+    "n_estimators": 100
+  },
+  "varieties_file": "D:\\PROJECTS\\AIML NEW\\artifacts\\metrics\\weerasinghe_forest\\varieties.csv"
+}

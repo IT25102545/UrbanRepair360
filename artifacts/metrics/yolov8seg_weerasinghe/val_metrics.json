@@ -1,0 +1,10 @@
+{
+  "member": "Weerasinghe",
+  "model": "YOLOv8n-seg",
+  "n_train": 324,
+  "n_val": 64,
+  "n_test_available": 48,
+  "best_val_miou": 0.5964319329679812,
+  "best_val_damage_iou": 0.5667949929310176,
+  "run_test": false
+}

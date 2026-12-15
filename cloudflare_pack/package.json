@@ -1,0 +1,8 @@
+{
+  "name": "urbanrepair360-cloudflare",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler pages deploy public --project-name urbanrepair360",
+    "preview": "python local_server.py"
+  }
+}

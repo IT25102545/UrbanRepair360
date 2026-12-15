@@ -1,0 +1,6 @@
+{
+  "model": "Depth-Anything-V2-Small",
+  "n": 484,
+  "note": "Relative depth on the fused final mask. Not centimetres.",
+  "mean_depth_contrast": 0.25864616402594204
+}

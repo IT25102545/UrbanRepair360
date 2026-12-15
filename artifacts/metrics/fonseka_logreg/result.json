@@ -1,0 +1,87 @@
+{
+  "member": "IT25102546 Fonseka D. V. A. N.",
+  "model": "sklearn LogisticRegression + StandardScaler",
+  "features_quality": [
+    "brightness_mean",
+    "dark_frac",
+    "laplacian_var",
+    "content_frac",
+    "overlay_score",
+    "overlay_flag"
+  ],
+  "features_gps": "gps_missing",
+  "not_used": [
+    "gps_lat",
+    "gps_lon",
+    "width",
+    "height"
+  ],
+  "validation": "fit train eval_primary; select by val macro-F1; test once",
+  "n_train": 2893,
+  "n_val": 667,
+  "n_test": 447,
+  "winner": "G_gridsearch_gps_3fold",
+  "winner_val_macro_f1": 0.4057306403875378,
+  "winner_val_accuracy": 0.8050974512743628,
+  "test_macro_f1": 0.3727718114788238,
+  "test_accuracy": 0.7874720357941835,
+  "heuristic_test_macro_f1": 0.2238,
+  "test_report": {
+    "littering_garbage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 132.0
+    },
+    "vandalism": {
+      "precision": 0.698744769874477,
+      "recall": 0.9175824175824175,
+      "f1-score": 0.7933491686460807,
+      "support": 182.0
+    },
+    "broken_road_sign": {
+      "precision": 0.7285714285714285,
+      "recall": 0.75,
+      "f1-score": 0.7391304347826086,
+      "support": 68.0
+    },
+    "damaged_road": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 10.0
+    },
+    "illegal_parking": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "mixed_issues": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "pothole": {
+      "precision": 0.5,
+      "recall": 0.041666666666666664,
+      "f1-score": 0.07692307692307693,
+      "support": 48.0
+    },
+    "accuracy": 0.7874720357941835,
+    "macro avg": {
+      "precision": 0.4181880283494151,
+      "recall": 0.38703558346415484,
+      "f1-score": 0.3727718114788238,
+      "support": 447.0
+    },
+    "weighted avg": {
+      "precision": 0.7443275285458881,
+      "recall": 0.7874720357941835,
+      "f1-score": 0.739021758279892,
+      "support": 447.0
+    }
+  },
+  "varieties_file": "D:\\PROJECTS\\AIML NEW\\artifacts\\metrics\\fonseka_logreg\\varieties.csv"
+}

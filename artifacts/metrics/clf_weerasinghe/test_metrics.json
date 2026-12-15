@@ -1,0 +1,35 @@
+{
+  "member": "Weerasinghe",
+  "hf_id": "facebook/dinov2-base",
+  "n_train": 2893,
+  "n_val": 667,
+  "best_val_macro_f1": 0.7937641478362638,
+  "freeze_backbone": true,
+  "run_test": true,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5690208900368341,
+      "train_macro_f1": 0.6333963242679145,
+      "val_macro_f1": 0.6876091694565235,
+      "val_acc": 0.904047976011994
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.16394856108357048,
+      "train_macro_f1": 0.8034835233458902,
+      "val_macro_f1": 0.7937641478362638,
+      "val_acc": 0.9490254872563718
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11479872925869536,
+      "train_macro_f1": 0.8439298206412384,
+      "val_macro_f1": 0.7901354953267703,
+      "val_acc": 0.9460269865067467
+    }
+  ],
+  "test_macro_f1": 0.7831248868668256,
+  "test_acc": 0.9485458612975392,
+  "n_test": 447
+}

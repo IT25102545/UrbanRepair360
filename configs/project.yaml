@@ -1,0 +1,112 @@
+project:
+  name: UrbanRepair360
+  version: "0.1.0"
+  seed: 42
+  python_local: "3.12"
+  compute:
+    local: cpu_scripts
+    training: google_colab_t4
+
+paths:
+  data_dir: data
+  processed_dir: data_processed
+  artifacts_dir: artifacts
+  reports_dir: reports
+  configs_dir: configs
+
+splits:
+  train: 0.65
+  val: 0.15
+  calibration: 0.10
+  test: 0.10
+  strategy: grouped_by_group_id
+  stratify_by: class_slug
+  # Official split file. Clean images only. Every later model must use this.
+  official_manifest: artifacts/splits/split_manifest.csv
+  leaky_ablation_manifest: artifacts/splits/split_manifest_random_leaky.csv
+
+grouping:
+  dhash_max_hamming: 8
+  merge_cross_class_near_dupes: true
+
+quality:
+  dark_frac_severe: 0.65
+  brightness_severe: 18.0
+  overlay_score_flag: 0.002
+
+preprocess:
+  image_size: 384
+  jpeg_quality: 95
+  drop_blank_black_brightness: 12.0
+  drop_blank_black_dark_frac: 0.75
+  drop_blank_white_brightness: 228.0
+  drop_blank_white_laplacian: 25.0
+  drop_min_content_frac: 0.12
+  letterbox: true
+  letterbox_fill: [114, 114, 114]
+  keep_one_per_visual_group: true
+  decisions_manifest: artifacts/preprocess/image_decisions.csv
+
+advance:
+  extra_train_visual_dups: true
+  phash_max_hamming: 10
+  thumb_cosine_dup: 0.985
+  label_noise_confidence: 0.75
+  overlay_weight: 0.4
+
+oversample_train_classes:
+  - illegal_parking
+  - mixed_issues
+
+classes:
+  - slug: littering_garbage
+    folder: Public Cleanliness + Environmental Issues/Littering Garbage on Public Places Issues
+    display: Littering / garbage on public places
+    domain: cleanliness
+  - slug: vandalism
+    folder: Public Cleanliness + Environmental Issues/Vandalism Issues
+    display: Vandalism
+    domain: cleanliness
+  - slug: broken_road_sign
+    folder: Road Issues/Broken Road Sign Issues
+    display: Broken road sign
+    domain: road
+  - slug: damaged_road
+    folder: Road Issues/Damaged Road issues
+    display: Damaged road
+    domain: road
+  - slug: illegal_parking
+    folder: Road Issues/Illegal Parking Issues
+    display: Illegal parking
+    domain: road
+  - slug: mixed_issues
+    folder: Road Issues/Mixed Issues
+    display: Mixed issues
+    domain: road
+    multilabel: true
+  - slug: pothole
+    folder: Road Issues/Pothole Issues
+    display: Pothole
+    domain: road
+
+primary_metrics:
+  classification: macro_f1
+  segmentation:
+    - miou
+    - boundary_f1
+  severity:
+    - quadratic_weighted_kappa
+    - level4_recall
+  safety:
+    - conformal_coverage
+    - prediction_set_size
+  ops:
+    - duplicate_precision
+    - unresolved_recall
+  do_not_optimize: accuracy
+
+ethics:
+  automatic_parking_fines: false
+  blur_faces_and_plates: true
+  metric_depth_without_calibration: false
+  research_use_only: true

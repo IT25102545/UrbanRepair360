@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>UrbanRepair360</title>
+  <style>
+    :root { color-scheme: light; --ink:#14221f; --teal:#0f5f5a; --line:#d7e3df; --paper:#f4f7f6; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: "Segoe UI", sans-serif; background:#e7eeeb; color:var(--ink); }
+    .phone { max-width: 430px; margin: 0 auto; min-height: 100vh; background: white; }
+    header { background: var(--teal); color: white; padding: 18px 16px 14px; }
+    header p { margin: 0; letter-spacing: .08em; font-size: 12px; text-transform: uppercase; }
+    header h1 { margin: 4px 0 0; font-size: 26px; }
+    main { padding: 16px; }
+    .frame { border: 1px dashed var(--line); border-radius: 16px; min-height: 240px; display:grid; place-items:center; overflow:hidden; background: var(--paper); }
+    img { width: 100%; display:block; }
+    button, .pick { display:block; width:100%; margin-top: 12px; border:0; border-radius: 12px; padding: 14px; font-size: 16px; font-weight: 700; }
+    .pick { background: white; color: var(--teal); border: 1px solid var(--teal); text-align:center; }
+    button { background: var(--teal); color: white; }
+    button:disabled { opacity: .55; }
+    .status { margin-top: 14px; padding: 12px; border-radius: 12px; background: #eef6f4; }
+    .card { margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; }
+    .card h2 { margin: 0 0 8px; font-size: 22px; }
+    .row { display:flex; justify-content:space-between; gap: 12px; padding: 6px 0; border-top: 1px solid var(--line); }
+    .muted { color:#5d6f6a; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <header>
+      <p>Group 23</p>
+      <h1>Report a street issue</h1>
+    </header>
+    <main>
+      <div class="frame" id="frame"><span class="muted">Take or choose a photo</span></div>
+      <input id="file" type="file" accept="image/*" capture="environment" hidden/>
+      <label class="pick" for="file">Choose photo</label>
+      <button id="send" disabled>Send</button>
+      <div class="status" id="status">The photo runs on this computer. The first one downloads the models, so leave this page open. It can take a while.</div>
+      <div class="card" id="result" hidden></div>
+    </main>
+  </div>
+  <script>
+    const file = document.getElementById("file");
+    const send = document.getElementById("send");
+    const frame = document.getElementById("frame");
+    const status = document.getElementById("status");
+    const result = document.getElementById("result");
+    let dataUrl = "";
+    const names = {
+      littering_garbage: "Litter",
+      vandalism: "Vandalism",
+      broken_road_sign: "Broken sign",
+      damaged_road: "Damaged road",
+      illegal_parking: "Illegal parking",
+      mixed_issues: "Mixed issues",
+      pothole: "Pothole"
+    };
+
+    file.onchange = () => {
+      const item = file.files && file.files[0];
+      if (!item) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.max(1, Math.round(img.width * scale));
+          canvas.height = Math.max(1, Math.round(img.height * scale));
+          canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+          dataUrl = canvas.toDataURL("image/jpeg", 0.86);
+          frame.innerHTML = "<img alt='Selected street photo' src='" + dataUrl + "'>";
+          send.disabled = false;
+          result.hidden = true;
+          status.textContent = "Ready to send.";
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(item);
+    };
+
+    function show(job) {
+      const fee = job.fee > 0 ? "Rs. " + job.fee : "Rs. 0";
+      result.hidden = false;
+      result.innerHTML = "<h2>" + (names[job.final_class] || job.final_class) + "</h2>"
+        + "<div class='row'><span>Confidence</span><strong>" + Math.round(job.class_confidence * 100) + "%</strong></div>"
+        + "<div class='row'><span>Urgency</span><strong>" + job.urgency + "</strong></div>"
+        + "<div class='row'><span>Fee</span><strong>" + fee + "</strong></div>"
+        + (job.sam_note ? "<p class='muted'>" + job.sam_note + "</p>" : "");
+    }
+
+    async function watch(id) {
+      for (;;) {
+        const res = await fetch("/api/jobs", { cache: "no-store" });
+        const data = await res.json();
+        const job = (data.jobs || []).find((item) => item.id === id);
+        if (!job) return;
+        if (job.status === "done") {
+          status.textContent = "Finished. It is on the dashboard.";
+          show(job);
+          send.disabled = false;
+          return;
+        }
+        if (job.status === "error") {
+          status.textContent = job.error || "The photo could not be processed.";
+          send.disabled = false;
+          return;
+        }
+        status.textContent = "Running " + (job.stage || "the chain") + "…";
+        await new Promise((resolve) => setTimeout(resolve, 2000));
+      }
+    }
+
+    send.onclick = async () => {
+      if (!dataUrl) return;
+      send.disabled = true;
+      result.hidden = true;
+      status.textContent = "Sending the photo…";
+      let lat = null;
+      let lon = null;
+      try {
+        const place = await new Promise((resolve, reject) => navigator.geolocation.getCurrentPosition(resolve, reject, { timeout: 4000 }));
+        lat = place.coords.latitude;
+        lon = place.coords.longitude;
+      } catch (err) {}
+      const res = await fetch("/api/jobs", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ image: dataUrl, lat, lon })
+      });
+      const data = await res.json();
+      if (!data.ok) {
+        status.textContent = data.error || "Send failed.";
+        send.disabled = false;
+        return;
+      }
+      watch(data.job.id);
+    };
+  </script>
+</body>
+</html>

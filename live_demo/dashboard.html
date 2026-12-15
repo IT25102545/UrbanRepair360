@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>UrbanRepair360 dashboard</title>
+  <style>
+    :root { --ink:#14221f; --teal:#0f5f5a; --line:#d7e3df; --paper:#f4f7f6; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: "Segoe UI", sans-serif; color:var(--ink); background:var(--paper); }
+    header { background:var(--teal); color:white; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; }
+    header h1 { margin:0; font-size:22px; }
+    header a { color:white; }
+    .wrap { display:grid; grid-template-columns: 320px 1fr; min-height: calc(100vh - 58px); }
+    aside { border-right:1px solid var(--line); background:white; }
+    .job { display:block; width:100%; text-align:left; background:white; border:0; border-bottom:1px solid var(--line); padding:12px 14px; cursor:pointer; }
+    .job strong { display:block; }
+    .job small { color:#5d6f6a; }
+    .job.active { background:#e7f3f1; }
+    main { padding:20px; }
+    .hero { display:grid; grid-template-columns: 1.2fr .8fr; gap:16px; }
+    img { width:100%; border-radius:12px; background:#dde6e2; }
+    .facts { display:grid; grid-template-columns: 1fr 1fr; gap:10px; }
+    .fact { background:white; border:1px solid var(--line); border-radius:12px; padding:12px; }
+    .fact span { display:block; color:#5d6f6a; font-size:13px; }
+    .fact strong { font-size:22px; }
+    .empty { color:#5d6f6a; }
+    @media (max-width: 800px) { .wrap, .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UrbanRepair360</h1>
+    <a href="/">Open the phone page</a>
+  </header>
+  <div class="wrap">
+    <aside id="list"></aside>
+    <main id="detail"><p class="empty">New photos appear here after the phone sends them.</p></main>
+  </div>
+  <script>
+    const names = {
+      littering_garbage: "Litter", vandalism: "Vandalism", broken_road_sign: "Broken sign",
+      damaged_road: "Damaged road", illegal_parking: "Illegal parking", mixed_issues: "Mixed issues", pothole: "Pothole"
+    };
+    let selected = null;
+    let jobs = [];
+
+    function drawList() {
+      const list = document.getElementById("list");
+      if (!jobs.length) {
+        list.innerHTML = "<p class='empty' style='padding:14px'>No photos yet.</p>";
+        return;
+      }
+      list.innerHTML = "";
+      jobs.forEach((job) => {
+        const button = document.createElement("button");
+        button.className = "job" + (job.id === selected ? " active" : "");
+        const label = job.final_class ? (names[job.final_class] || job.final_class) : (job.stage || job.status);
+        const fee = job.status === "done" ? "Rs. " + (job.fee || 0) : job.status;
+        button.innerHTML = "<strong>" + job.id + " · " + label + "</strong><small>" + fee + "</small>";
+        button.onclick = () => { selected = job.id; draw(); };
+        list.appendChild(button);
+      });
+    }
+
+    function drawDetail() {
+      const detail = document.getElementById("detail");
+      const job = jobs.find((item) => item.id === selected) || jobs[0];
+      if (!job) {
+        detail.innerHTML = "<p class='empty'>New photos appear here after the phone sends them.</p>";
+        return;
+      }
+      selected = job.id;
+      if (job.status !== "done") {
+        detail.innerHTML = "<p>" + job.id + " is " + (job.stage || job.status) + ".</p>"
+          + (job.error ? "<p>" + job.error + "</p>" : "")
+          + "<img alt='Uploaded photo' src='" + job.photo + "'>";
+        return;
+      }
+      detail.innerHTML = "<div class='hero'><div><img alt='Uploaded photo' src='" + job.photo + "'></div><div><img alt='SAM 3 mask' src='/files/" + job.mask + "'></div></div>"
+        + "<div class='facts'>"
+        + fact("Class", names[job.final_class] || job.final_class)
+        + fact("Confidence", Math.round(job.class_confidence * 100) + "%")
+        + fact("Urgency", String(job.urgency))
+        + fact("Fee", "Rs. " + job.fee)
+        + fact("Area", String(job.area))
+        + fact("Obstruction", String(job.obstruction))
+        + fact("Depth contrast", String(job.depth_contrast))
+        + fact("Fine issued", job.auto_fine ? "Yes" : "No")
+        + "</div>"
+        + (job.sam_note ? "<p>" + job.sam_note + "</p>" : "");
+    }
+
+    function fact(label, value) {
+      return "<div class='fact'><span>" + label + "</span><strong>" + value + "</strong></div>";
+    }
+
+    function draw() { drawList(); drawDetail(); }
+
+    async function pull() {
+      try {
+        const res = await fetch("/api/jobs", { cache: "no-store" });
+        const data = await res.json();
+        jobs = data.jobs || [];
+        draw();
+      } catch (err) {}
+    }
+    pull();
+    setInterval(pull, 2000);
+  </script>
+</body>
+</html>

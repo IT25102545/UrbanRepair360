@@ -1,0 +1,32 @@
+{
+  "image_size": 384,
+  "pixel_range_on_disk": "uint8_0_255",
+  "train_pixels": 925876224,
+  "fit_on": "letterboxed train images including safe extra augs",
+  "n_train_images": 6279,
+  "dataset": {
+    "mean": [
+      0.47849268955380875,
+      0.4698141945201586,
+      0.4559783629117614
+    ],
+    "std": [
+      0.27456091367856517,
+      0.26894307065266027,
+      0.2723312978411432
+    ]
+  },
+  "imagenet": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "how_to_apply": "ToTensor() scales 0-255 JPEG to 0-1, then Normalize(mean, std)."
+}

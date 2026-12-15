@@ -1,0 +1,13 @@
+UrbanRepair360 folder for the new PC.
+
+This is the working project: code, photos, trained checkpoints, and the model files the live demo loads.
+The old virtual environment and the zip backups were not copied. Create a new environment here.
+
+Python 3.12. Then install:
+  pip install -r requirements.txt
+  pip install torch torchvision transformers ultralytics
+
+The photo pipeline is live_demo/chain.py. From the live_demo folder:
+  python -u server.py
+Phone: http://127.0.0.1:8790/mobile/
+Dashboard: http://127.0.0.1:8790/dashboard/

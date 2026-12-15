@@ -1,0 +1,7 @@
+{
+  "member": "Weerasinghe",
+  "n_gps_images": 1318,
+  "n_candidate_pairs": 252,
+  "time_column": "not in split_manifest.csv",
+  "rule": "same class, different group_id, GPS <= 50m or cosine >= 0.92 within 80m"
+}

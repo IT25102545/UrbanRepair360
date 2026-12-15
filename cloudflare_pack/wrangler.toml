@@ -1,0 +1,7 @@
+name = "urbanrepair360"
+compatibility_date = "2024-11-12"
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "JOBS_KV"
+id = "5f8f049608a04a51b0ec66bcd9a49243"

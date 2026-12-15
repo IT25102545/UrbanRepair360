@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanRepair360 · Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<style>
+  :root {
+    --ink:#14181d; --muted:#5d6872; --line:rgba(20,24,29,.08); --bg:#e7edf1;
+    --panel:#fff; --teal:#0f5f5a; --teal-2:#14756e; --mist:#e8f4f2; --gold:#c4a15a;
+    --shadow:0 16px 40px rgba(20,24,29,.08);
+    --u1:#5c6b7a; --u2:#1d6a8a; --u3:#c47a1a; --u4:#b42318;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;color:var(--ink);font-family:Manrope,sans-serif;
+    background:radial-gradient(900px 320px at 0% 0%,rgba(15,95,90,.16),transparent 55%),
+      radial-gradient(700px 280px at 100% 0%,rgba(196,161,90,.18),transparent 50%),var(--bg)}
+  button,input,select{font:inherit}
+  .top{display:flex;flex-direction:column;gap:10px;padding:22px 28px 8px}
+  .brand{display:flex;flex-direction:column;gap:2px}
+  .eyebrow{margin:0;letter-spacing:.16em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--teal)}
+  h1{margin:0;font-family:Outfit,Manrope,sans-serif;font-weight:800;font-size:34px;letter-spacing:-.03em;line-height:1.05}
+  .lede{margin:0;max-width:520px;color:var(--muted);font-size:14px;line-height:1.45}
+  .sync{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 28px 8px}
+  .sync .pill{border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;background:var(--mist);color:var(--teal)}
+  .sync .pill.warn{background:#fdecec;color:var(--u4)}
+  .sync a{color:var(--teal);font-weight:700;font-size:13px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 28px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:28px;letter-spacing:-.04em;line-height:1.1}
+  .stat span{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  main{display:grid;grid-template-columns:minmax(320px,0.95fr) minmax(0,1.25fr);gap:14px;padding:12px 20px 24px 12px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+  .mapbox{height:280px;position:relative}
+  #map{height:100%;width:100%}
+  .mapnote{position:absolute;left:12px;bottom:12px;z-index:500;background:rgba(255,255,255,.92);
+    border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:12px;font-weight:600;color:var(--muted)}
+  #detail{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px;border-top:1px solid var(--line);min-height:96px}
+  #detail img,#detail .ph{width:120px;height:84px;object-fit:cover;border-radius:14px;background:#e4eaee}
+  #detail h3{margin:0 0 4px;font-size:16px}
+  #detail p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+  .dash-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .dash-actions button{border:1px solid var(--line);background:#f7f9fa;border-radius:12px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer;color:var(--ink)}
+  .dash-actions button.on{color:#fff;box-shadow:0 0 0 2px rgba(15,95,90,.18)}
+  .dash-actions button.on[data-status="queued"]{background:#14756e;border-color:#14756e}
+  .dash-actions button.on[data-status="needs_person"]{background:#b42318;border-color:#b42318}
+  .dash-actions button.on[data-status="repairing"]{background:#c47a1a;border-color:#c47a1a}
+  .dash-actions button.on[data-status="done"]{background:#1d6a8a;border-color:#1d6a8a}
+  .dash-actions button:disabled{opacity:.55;cursor:wait}
+  .dash-actions.danger-row{margin-top:8px}
+  .dash-actions button.danger{background:#fff5f4;border-color:rgba(180,35,24,.35);color:#b42318}
+  .dash-actions button.danger:hover{background:#b42318;border-color:#b42318;color:#fff}
+  .status-chip{display:inline-flex;align-items:center;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+  .status-chip.queued{background:#14756e}
+  .status-chip.needs_person{background:#b42318}
+  .status-chip.repairing{background:#c47a1a}
+  .status-chip.done{background:#1d6a8a}
+  .status-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .status-row .label{font-size:12px;font-weight:700;color:var(--muted)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;padding:14px 14px 0}
+  .filters button{border:1px solid var(--line);background:#f7f9fa;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}
+  .filters button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+  .classpick{padding:10px 14px 0;display:flex;gap:8px;align-items:center}
+  .classpick span{font-size:12px;font-weight:700;color:var(--muted)}
+  .classpick select{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:#f7f9fa}
+  .tools{display:flex;gap:8px;align-items:center;padding:12px 14px}
+  .tools input{flex:1;border:1px solid var(--line);background:#f7f9fa;border-radius:12px;padding:10px 12px;outline:none}
+  .list{max-height:calc(100vh - 250px);overflow:auto}
+  .job{width:100%;display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:12px 16px;border:0;border-top:1px solid var(--line);background:#fff;text-align:left;cursor:pointer;align-items:center}
+  .job:hover{background:#f7fbfb}.job.selected{background:var(--mist);box-shadow:inset 3px 0 0 var(--teal-2)}
+  .job img,.job .ph{width:96px;height:72px;object-fit:cover;border-radius:12px;background:#e4eaee}
+  .title-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .job h3{margin:0 0 3px;font-size:14px}
+  .meta{margin:0;color:var(--muted);font-size:12px;line-height:1.4}
+  .progress{height:6px;margin-top:8px;border-radius:99px;background:#e7edf1;overflow:hidden}
+  .progress span{display:block;height:100%;border-radius:99px;background:var(--teal)}
+  .pill{border-radius:999px;padding:4px 8px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+  .u1{background:var(--u1)}.u2{background:var(--u2)}.u3{background:var(--u3)}.u4{background:var(--u4)}
+  .flag{font-size:11px;font-weight:700;color:var(--u4)}.flag.ok{color:var(--teal)}
+  .empty{padding:28px 16px;color:var(--muted)}.foot{padding:0 16px 14px;color:var(--muted);font-size:12px;line-height:1.45}
+  .lightbox{position:fixed;inset:0;background:rgba(10,14,18,.88);display:grid;place-items:center;z-index:9999;padding:24px}
+  .lightbox[hidden]{display:none!important}
+  .lightbox figure{margin:0;max-width:min(920px,100%);text-align:center}
+  .lightbox img{max-width:100%;max-height:78vh;border-radius:16px}
+  .lightbox figcaption{margin-top:12px;color:#f6f1e8;font-weight:600}
+  .lightbox-close{position:absolute;top:16px;right:16px;border:0;background:#f6f1e8;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer}
+  @media (max-width:960px){
+    main{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.list{max-height:420px}.mapbox{height:220px}
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">
+    <p class="eyebrow">Operations desk</p>
+    <h1>UrbanRepair360</h1>
+  </div>
+  <p class="lede">Submitted reports are listed here. A new report shows as in progress, then displays its class, urgency, and fee.</p>
+</div>
+<div class="sync">
+  <span class="pill" id="syncPill">Loading reports…</span>
+  <a href="/mobile/">Field report</a>
+  <button type="button" id="exportDashBtn" class="pill" style="border:0;cursor:pointer">Export summary CSV</button>
+</div>
+<div class="stats" id="stats"></div>
+<main>
+  <section class="panel">
+    <div class="mapbox">
+      <div id="map"></div>
+      <div class="mapnote" id="mapnote">Loading map…</div>
+    </div>
+    <div id="detail"></div>
+  </section>
+  <section class="panel">
+    <div class="filters" id="filters" hidden></div>
+    <label class="classpick">
+      <span>Class</span>
+      <select id="classes">
+        <option value="all">All classes</option>
+        <option value="littering_garbage">Litter</option>
+        <option value="vandalism">Vandalism</option>
+        <option value="broken_road_sign">Broken sign</option>
+        <option value="damaged_road">Damaged road</option>
+        <option value="illegal_parking">Illegal parking</option>
+        <option value="mixed_issues">Mixed issues</option>
+        <option value="pothole">Pothole</option>
+      </select>
+    </label>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search class or report id" autocomplete="off"/>
+      <span class="sortnote">Highest urgency first</span>
+    </div>
+    <div class="list" id="rows"></div>
+    <p class="foot" id="foot"></p>
+  </section>
+</main>
+<div id="lightbox" class="lightbox" hidden>
+  <button type="button" class="lightbox-close" id="lightboxClose">Close</button>
+  <figure>
+    <img id="lightboxImg" alt=""/>
+    <figcaption id="lightboxCap"></figcaption>
+  </figure>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

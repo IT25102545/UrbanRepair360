@@ -1,0 +1,23 @@
+{
+  "n_train_labels": 150,
+  "n_val": 64,
+  "val_exact_agreement": 0.5,
+  "val_quadratic_weighted_kappa_between_labelers": 0.6048643592142189,
+  "class_only_qwk_vs_fonseka": 0.08358631855899612,
+  "class_only_qwk_vs_weerasinghe": 0.1853727144866385,
+  "learned_head_qwk_vs_fonseka": 0.10703068374003377,
+  "learned_head_qwk_vs_weerasinghe": 0.18692421991084696,
+  "formula_qwk_vs_fonseka": 0.09018471568272368,
+  "formula_qwk_vs_weerasinghe": -0.0280877260484802,
+  "features_class_only": [
+    "hazard"
+  ],
+  "features_learned_head": [
+    "hazard",
+    "damage_area_ratio",
+    "obstruction_ratio",
+    "rel_depth_contrast"
+  ],
+  "test_photos": "not used",
+  "note": "Both learned models were fit on the training labels only. Formula urgency was scored against the validation labels and was not used as a training label. Test photos were not labelled."
+}

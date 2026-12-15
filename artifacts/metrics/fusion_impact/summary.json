@@ -1,0 +1,21 @@
+{
+  "n": 484,
+  "train_quantiles": [
+    0.28435154519975187,
+    0.466583527152737,
+    0.6055087217771344
+  ],
+  "urgency_counts": {
+    "1": 116,
+    "2": 130,
+    "3": 119,
+    "4": 119
+  },
+  "weights": {
+    "hazard": 0.4,
+    "area": 0.25,
+    "obstruction": 0.2,
+    "depth_contrast": 0.15
+  },
+  "note": "Urgency bins fit on train only. No centimetre depth. No automatic parking fines."
+}

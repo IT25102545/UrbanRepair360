@@ -1,0 +1,6 @@
+{
+  "n": 484,
+  "val_damage_iou": 0.6078728291384612,
+  "test_damage_iou": 0.5813900296745997,
+  "masks": "artifacts/masks/mask_3"
+}

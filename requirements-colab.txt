@@ -1,0 +1,14 @@
+# Google Colab T4 — training / segmentation / depth ONLY
+# Do not use this file to re-split data. Load artifacts/splits/split_manifest.csv.
+-r requirements.txt
+torch
+torchvision
+albumentations>=1.4
+xgboost>=2.0
+optuna>=3.6
+ultralytics>=8.2
+timm>=1.0
+mlflow>=2.14
+shap>=0.45
+onnx>=1.16
+onnxruntime>=1.18

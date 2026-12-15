@@ -1,0 +1,24 @@
+{
+  "fit_on": "eval_primary train only",
+  "n_train_eval_primary": 2893,
+  "class_prior": {
+    "littering_garbage": 0.29623228482544073,
+    "vandalism": 0.40753543034911854,
+    "broken_road_sign": 0.15243691669547182,
+    "damaged_road": 0.02212236432768752,
+    "illegal_parking": 0.0076045627376425855,
+    "mixed_issues": 0.006221914967162115,
+    "pothole": 0.10784652609747666
+  },
+  "logit_adjustment": {
+    "littering_garbage": -1.2166113863783552,
+    "vandalism": -0.8976274044387642,
+    "broken_road_sign": -1.8810044295292891,
+    "damaged_road": -3.8111662216164635,
+    "illegal_parking": -4.879006851617819,
+    "mixed_issues": -5.07967754707997,
+    "pothole": -2.227046117166653
+  },
+  "how_to_apply": "At inference, logits_c -= tau * logit_adjustment[c]. Start tau=1.0; tune on val macro-F1.",
+  "optimize": "macro_f1_not_accuracy"
+}

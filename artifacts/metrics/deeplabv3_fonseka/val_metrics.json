@@ -1,0 +1,47 @@
+{
+  "member": "Fonseka",
+  "model": "DeepLabV3Plus-ResNet50",
+  "n_train": 324,
+  "n_val": 64,
+  "n_test_available": 48,
+  "best_val_damage_iou": 0.6061055064201355,
+  "run_test": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5361283075662306,
+      "val_miou": 0.531523585319519,
+      "val_damage_iou": 0.5119844079017639
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4003598644041721,
+      "val_miou": 0.5692019462585449,
+      "val_damage_iou": 0.5220635533332825
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3502989461024602,
+      "val_miou": 0.6202019453048706,
+      "val_damage_iou": 0.5654521584510803
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2787758125751107,
+      "val_miou": 0.5696108341217041,
+      "val_damage_iou": 0.5495582222938538
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2654364789709633,
+      "val_miou": 0.6333075165748596,
+      "val_damage_iou": 0.5655115842819214
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.18886265186248002,
+      "val_miou": 0.6665072441101074,
+      "val_damage_iou": 0.6061055064201355
+    }
+  ]
+}

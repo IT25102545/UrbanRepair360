@@ -1,0 +1,29 @@
+# Python & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Datasets & large model weights (host on Hugging Face / Google Drive)
+data/
+data_processed/
+live_demo/weights/
+live_demo/files/
+live_demo/sam3.pt
+artifacts/masks/png/
+*.pt
+!artifacts/cases/*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+*.zip
+
+# Local Cloudflare / secrets / OS
+.env
+.env.*
+cloudflare_pack/.wrangler/
+cloudflare_pack/.local_inbox.json
+.DS_Store

@@ -1,0 +1,39 @@
+{
+  "member": "Fonseka",
+  "hf_id": "facebook/convnextv2-base-22k-224",
+  "n_train": 2893,
+  "n_val": 667,
+  "best_val_macro_f1": 0.8349889375808895,
+  "freeze_backbone": false,
+  "run_test": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6277537738116934,
+      "train_macro_f1": 0.6029159224486119,
+      "val_macro_f1": 0.7982414573207413,
+      "val_acc": 0.9700149925037481
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.10504073658143613,
+      "train_macro_f1": 0.877613333394682,
+      "val_macro_f1": 0.8111927524401664,
+      "val_acc": 0.9700149925037481
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.046425923663572975,
+      "train_macro_f1": 0.952901296864688,
+      "val_macro_f1": 0.8349889375808895,
+      "val_acc": 0.9805097451274363
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.018906814237104292,
+      "train_macro_f1": 0.9850230089337372,
+      "val_macro_f1": 0.8140984730225072,
+      "val_acc": 0.9790104947526237
+    }
+  ]
+}

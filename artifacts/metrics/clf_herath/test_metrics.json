@@ -1,0 +1,42 @@
+{
+  "member": "Herath",
+  "hf_id": "google/vit-base-patch16-224",
+  "n_train": 2893,
+  "n_val": 667,
+  "best_val_macro_f1": 0.7816245829127207,
+  "freeze_backbone": false,
+  "run_test": true,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.692128682003646,
+      "train_macro_f1": 0.6015919950707849,
+      "val_macro_f1": 0.743344105686522,
+      "val_acc": 0.9640179910044977
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.16077321899795344,
+      "train_macro_f1": 0.8452642692628574,
+      "val_macro_f1": 0.7816245829127207,
+      "val_acc": 0.9730134932533733
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.06556575180337508,
+      "train_macro_f1": 0.9392458535818381,
+      "val_macro_f1": 0.7521534377058029,
+      "val_acc": 0.9700149925037481
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.028540322258991228,
+      "train_macro_f1": 0.985845586273007,
+      "val_macro_f1": 0.7775774243477612,
+      "val_acc": 0.952023988005997
+    }
+  ],
+  "test_macro_f1": 0.85810200604742,
+  "test_acc": 0.970917225950783,
+  "n_test": 447
+}
